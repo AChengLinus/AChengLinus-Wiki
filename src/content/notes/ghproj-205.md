@@ -3,8 +3,8 @@ title: "semantica：面向可审计 AI 系统的语义图谱基础设施"
 description: "面向可审计 AI 系统的语义图谱基础设施 · semantica-agi/semantica · ⭐ 15k"
 pubDate: "2026-08-15"
 heroImage: "/images/notes/semantica-agi-semantica/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "安全", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "安全", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [127期](https://www.bilibili.com/video/BV1xHgg6NEJA)（UP主：IT咖啡馆 · 2026-08-15）

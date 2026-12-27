@@ -3,8 +3,8 @@ title: "open-source-games：开源游戏合集"
 description: "开源游戏合集 · bobeff/open-source-games · ⭐ 19k"
 pubDate: "2025-11-15"
 heroImage: "/images/notes/bobeff-open-source-games/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "游戏3D"]
+badge: "知识库"
+tags: ["知识库", "游戏3D"]
 ---
 
 > 📺 出自 GitHub 一周热点 [94期](https://www.bilibili.com/video/BV1eUC1BbEj2)（UP主：IT咖啡馆 · 2025-11-15）

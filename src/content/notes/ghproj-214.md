@@ -3,8 +3,8 @@ title: "maka：Apache 的本地优先 AI Agent 工作台"
 description: "Apache 的本地优先 AI Agent 工作台 · apache/maka · ⭐ 6.1k"
 pubDate: "2026-08-29"
 heroImage: "/images/notes/apache-maka/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [129期](https://www.bilibili.com/video/BV1wW421X7uU)（UP主：IT咖啡馆 · 2026-08-29）

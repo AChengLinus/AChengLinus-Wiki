@@ -3,8 +3,8 @@ title: "monty：安全Python 解释器"
 description: "安全Python 解释器 · pydantic/monty · ⭐ 10k"
 pubDate: "2026-02-15"
 heroImage: "/images/notes/pydantic-monty/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "安全"]
+badge: "知识库"
+tags: ["知识库", "AI", "安全"]
 ---
 
 > 📺 出自 GitHub 一周热点 [104期](https://www.bilibili.com/video/BV1e7ZJBREu8)（UP主：IT咖啡馆 · 2026-02-15）

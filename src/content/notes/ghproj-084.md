@@ -3,8 +3,8 @@ title: "openclaw：个人AI助理"
 description: "个人AI助理 · openclaw/openclaw · ⭐ 397k"
 pubDate: "2026-01-31"
 heroImage: "/images/notes/openclaw-openclaw/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [102期](https://www.bilibili.com/video/BV1966CBLEKJ)（UP主：IT咖啡馆 · 2026-01-31）

@@ -3,8 +3,8 @@ title: "archify：生成可信的架构图的 Skill"
 description: "生成可信的架构图的 Skill · tt-a1i/archify · ⭐ 114k"
 pubDate: "2026-09-06"
 heroImage: "/images/notes/tt-a1i-archify/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [130期](https://www.bilibili.com/video/BV1m4bn6jErE)（UP主：IT咖啡馆 · 2026-09-06）

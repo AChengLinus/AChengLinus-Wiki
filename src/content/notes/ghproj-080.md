@@ -3,8 +3,8 @@ title: "data-engineering-zoomcamp：数据工程实战课程"
 description: "数据工程实战课程 · DataTalksClub/data-engineering-zoomcamp · ⭐ 48k"
 pubDate: "2026-01-24"
 heroImage: "/images/notes/datatalksclub-data-engineering-zoomcamp/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "数据", "系统工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "数据", "系统工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [101期](https://www.bilibili.com/video/BV1fqzrB1Enm)（UP主：IT咖啡馆 · 2026-01-24）

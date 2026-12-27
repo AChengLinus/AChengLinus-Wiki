@@ -3,8 +3,8 @@ title: "TrendRadar：多平台热点聚合与 AI 分析"
 description: "多平台热点聚合与 AI 分析 · sansan0/TrendRadar · ⭐ 65k"
 pubDate: "2025-11-15"
 heroImage: "/images/notes/sansan0-trendradar/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "数据", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "数据", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [94期](https://www.bilibili.com/video/BV1eUC1BbEj2)（UP主：IT咖啡馆 · 2025-11-15）

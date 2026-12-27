@@ -3,8 +3,8 @@ title: "Mole：macOS 系统清理工具"
 description: "macOS 系统清理工具 · tw93/Mole · ⭐ 79k"
 pubDate: "2026-01-02"
 heroImage: "/images/notes/tw93-mole/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "系统工具", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "系统工具", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [99期](https://www.bilibili.com/video/BV1mJiFBKE48)（UP主：IT咖啡馆 · 2026-01-02）

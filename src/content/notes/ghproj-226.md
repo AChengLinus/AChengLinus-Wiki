@@ -3,8 +3,8 @@ title: "security-audit-skill：Cloudflare 的代码安全审计 Skill"
 description: "Cloudflare 的代码安全审计 Skill · cloudflare/security-audit-skill · ⭐ 90k"
 pubDate: "2026-09-26"
 heroImage: "/images/notes/cloudflare-security-audit-skill/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "安全", "编程工具", "AI"]
+badge: "知识库"
+tags: ["知识库", "安全", "编程工具", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [132期](https://www.bilibili.com/video/BV15Mh96xEZH)（UP主：IT咖啡馆 · 2026-09-26）

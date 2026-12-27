@@ -3,8 +3,8 @@ title: "DESIGN.md：给 AI 编程 Agent 用的设计系统记忆格式"
 description: "给 AI 编程 Agent 用的设计系统记忆格式 · google-labs-code/design.md · ⭐ 30k"
 pubDate: "2026-07-04"
 heroImage: "/images/notes/google-labs-code-design.md/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [121期](https://www.bilibili.com/video/BV19SMF67EoZ)（UP主：IT咖啡馆 · 2026-07-04）

@@ -3,8 +3,8 @@ title: "Ponytail：让 AI 少写代码的 Skill"
 description: "让 AI 少写代码的 Skill · DietrichGebert/ponytail · ⭐ 220k"
 pubDate: "2026-12-19"
 heroImage: "/images/notes/dietrichgebert-ponytail/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [142期](https://www.bilibili.com/video/BV1WiUvzLE1o)（UP主：IT咖啡馆 · 2026-12-19）

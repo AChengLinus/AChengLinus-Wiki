@@ -3,8 +3,8 @@ title: "unsloth：大模型微调工具"
 description: "大模型微调工具 · unslothai/unsloth · ⭐ 85k"
 pubDate: "2025-02-16"
 heroImage: "/images/notes/unslothai-unsloth/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计", "音视频"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计", "音视频"]
 ---
 
 > 📺 出自 GitHub 一周热点 [61期](https://www.bilibili.com/video/BV1feA3eFEJo)（UP主：IT咖啡馆 · 2025-02-16）

@@ -3,8 +3,8 @@ title: "Openship：开源自托管部署平台"
 description: "开源自托管部署平台 · oblien/openship · ⭐ 16k"
 pubDate: "2026-07-25"
 heroImage: "/images/notes/oblien-openship/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [124期](https://www.bilibili.com/video/BV15s3K66EmB)（UP主：IT咖啡馆 · 2026-07-25）

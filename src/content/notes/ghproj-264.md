@@ -3,8 +3,8 @@ title: "MAGI-2 Preview：超高性价比的新视频生成模型"
 description: "超高性价比的新视频生成模型 · SandAI-org/MAGI-2-preview · ⭐ 1.0k"
 pubDate: "2026-11-28"
 heroImage: "/images/notes/sandai-org-magi-2-preview/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "音视频", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "音视频", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [140期](https://www.bilibili.com/video/BV1pz1tzJE2p)（UP主：IT咖啡馆 · 2026-11-28）

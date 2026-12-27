@@ -3,8 +3,8 @@ title: "codex：OpenAI 的开放智能体框架"
 description: "OpenAI 的开放智能体框架 · openai/codex · ⭐ 140k"
 pubDate: "2026-08-29"
 heroImage: "/images/notes/openai-codex/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [129期](https://www.bilibili.com/video/BV1wW421X7uU)（UP主：IT咖啡馆 · 2026-08-29）

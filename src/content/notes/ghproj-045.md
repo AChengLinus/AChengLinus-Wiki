@@ -3,8 +3,8 @@ title: "PlayCanvas Engine：Web 原生 3D 引擎"
 description: "Web 原生 3D 引擎 · playcanvas/engine · ⭐ 18k"
 pubDate: "2025-11-29"
 heroImage: "/images/notes/playcanvas-engine/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "游戏3D", "设计"]
+badge: "知识库"
+tags: ["知识库", "游戏3D", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [95期](https://www.bilibili.com/video/BV1EVSLBYEJe)（UP主：IT咖啡馆 · 2025-11-29）

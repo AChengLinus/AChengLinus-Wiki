@@ -3,8 +3,8 @@ title: "remotion：React 生成视频"
 description: "React 生成视频 · remotion-dev/remotion · ⭐ 82k"
 pubDate: "2026-01-31"
 heroImage: "/images/notes/remotion-dev-remotion/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "音视频", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "音视频", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [102期](https://www.bilibili.com/video/BV1966CBLEKJ)（UP主：IT咖啡馆 · 2026-01-31）

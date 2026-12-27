@@ -3,8 +3,8 @@ title: "colibri：消费级和异构硬件上运行前沿 MoE 模型"
 description: "消费级和异构硬件上运行前沿 MoE 模型 · JustVugg/colibri · ⭐ 58k"
 pubDate: "2026-09-19"
 heroImage: "/images/notes/justvugg-colibri/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "机器人"]
+badge: "知识库"
+tags: ["知识库", "AI", "机器人"]
 ---
 
 > 📺 出自 GitHub 一周热点 [131期](https://www.bilibili.com/video/BV152eS69EX4)（UP主：IT咖啡馆 · 2026-09-19）

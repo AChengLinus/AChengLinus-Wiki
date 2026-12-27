@@ -3,8 +3,8 @@ title: "Pixelle-Video：AI 全自动短视频"
 description: "AI 全自动短视频 · AIDC-AI/Pixelle-Video · ⭐ 31k"
 pubDate: "2026-05-02"
 heroImage: "/images/notes/aidc-ai-pixelle-video/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "音视频", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "音视频", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [113期](https://www.bilibili.com/video/BV1GcR3B9EuN)（UP主：IT咖啡馆 · 2026-05-02）

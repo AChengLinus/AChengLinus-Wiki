@@ -3,8 +3,8 @@ title: "OpenViking：上下文数据库"
 description: "上下文数据库 · volcengine/OpenViking · ⭐ 44k"
 pubDate: "2026-03-21"
 heroImage: "/images/notes/volcengine-openviking/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [107期](https://www.bilibili.com/video/BV1ekwfz2EhS)（UP主：IT咖啡馆 · 2026-03-21）

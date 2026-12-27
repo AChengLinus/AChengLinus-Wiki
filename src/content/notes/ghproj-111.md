@@ -3,8 +3,8 @@ title: "awesome-openclaw-skills：OpenClaw技能宝库"
 description: "OpenClaw技能宝库 · VoltAgent/awesome-openclaw-skills · ⭐ 54k"
 pubDate: "2026-03-21"
 heroImage: "/images/notes/voltagent-awesome-openclaw-skills/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [107期](https://www.bilibili.com/video/BV1ekwfz2EhS)（UP主：IT咖啡馆 · 2026-03-21）

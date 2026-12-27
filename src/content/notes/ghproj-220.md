@@ -3,8 +3,8 @@ title: "i-have-adhd：让 AI 编程助手输出更直接"
 description: "让 AI 编程助手输出更直接 · ayghri/i-have-adhd · ⭐ 68k"
 pubDate: "2026-09-19"
 heroImage: "/images/notes/ayghri-i-have-adhd/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [131期](https://www.bilibili.com/video/BV152eS69EX4)（UP主：IT咖啡馆 · 2026-09-19）

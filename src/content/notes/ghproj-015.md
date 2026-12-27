@@ -3,8 +3,8 @@ title: "source-sdk-2013：V社的游戏SDK"
 description: "V社的游戏SDK · ValveSoftware/source-sdk-2013 · ⭐ 10k"
 pubDate: "2025-02-23"
 heroImage: "/images/notes/valvesoftware-source-sdk-2013/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "游戏3D"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "游戏3D"]
 ---
 
 > 📺 出自 GitHub 一周热点 [62期](https://www.bilibili.com/video/BV1JRA2eYEpM)（UP主：IT咖啡馆 · 2025-02-23）

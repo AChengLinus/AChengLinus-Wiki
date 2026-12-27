@@ -3,8 +3,8 @@ title: "text-to-cad：CAD 的 Agent Skills 技能库"
 description: "CAD 的 Agent Skills 技能库 · earthtojake/text-to-cad · ⭐ 29k"
 pubDate: "2026-09-19"
 heroImage: "/images/notes/earthtojake-text-to-cad/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "机器人", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "机器人", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [131期](https://www.bilibili.com/video/BV152eS69EX4)（UP主：IT咖啡馆 · 2026-09-19）

@@ -3,8 +3,8 @@ title: "Kimi k3：Kimi 最新旗舰模型"
 description: "Kimi 最新旗舰模型 · MoonshotAI/kimi-code · ⭐ 8.5k"
 pubDate: "2026-07-25"
 heroImage: "/images/notes/moonshotai-kimi-code/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [124期](https://www.bilibili.com/video/BV15s3K66EmB)（UP主：IT咖啡馆 · 2026-07-25）

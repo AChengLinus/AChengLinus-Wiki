@@ -3,8 +3,8 @@ title: "Google AI Edge Gallery：手机上的AI模型体验馆"
 description: "手机上的AI模型体验馆 · google-ai-edge/gallery · ⭐ 26k"
 pubDate: "2026-04-12"
 heroImage: "/images/notes/google-ai-edge-gallery/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [110期](https://www.bilibili.com/video/BV1YsDyBrEqm)（UP主：IT咖啡馆 · 2026-04-12）

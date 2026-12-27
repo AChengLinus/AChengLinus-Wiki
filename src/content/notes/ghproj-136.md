@@ -3,8 +3,8 @@ title: "DeepTutor：港大AI个性化私教"
 description: "港大AI个性化私教 · HKUDS/DeepTutor · ⭐ 69k"
 pubDate: "2026-04-25"
 heroImage: "/images/notes/hkuds-deeptutor/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "网络"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "网络"]
 ---
 
 > 📺 出自 GitHub 一周热点 [112期](https://www.bilibili.com/video/BV13XoDBuE71)（UP主：IT咖啡馆 · 2026-04-25）

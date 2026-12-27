@@ -3,8 +3,8 @@ title: "Odysseus：自托管AI工作空间"
 description: "自托管AI工作空间 · pewdiepie-archdaemon/odysseus · ⭐ 97k"
 pubDate: "2026-06-13"
 heroImage: "/images/notes/pewdiepie-archdaemon-odysseus/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [118期](https://www.bilibili.com/video/BV1w9J56wEu5)（UP主：IT咖啡馆 · 2026-06-13）

@@ -3,8 +3,8 @@ title: "Cognee：AI的个性化动态记忆"
 description: "AI的个性化动态记忆 · topoteretes/cognee · ⭐ 34k"
 pubDate: "2025-12-06"
 heroImage: "/images/notes/topoteretes-cognee/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [96期](https://www.bilibili.com/video/BV17K2sBEEUR)（UP主：IT咖啡馆 · 2025-12-06）

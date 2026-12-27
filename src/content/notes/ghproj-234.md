@@ -3,8 +3,8 @@ title: "DBX：支持多种数据库的轻量开源客户端"
 description: "支持多种数据库的轻量开源客户端 · t8y2/dbx · ⭐ 35k"
 pubDate: "2026-10-05"
 heroImage: "/images/notes/t8y2-dbx/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "数据", "系统工具", "AI"]
+badge: "知识库"
+tags: ["知识库", "数据", "系统工具", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [133期](https://www.bilibili.com/video/BV1GbH469Erp)（UP主：IT咖啡馆 · 2026-10-05）

@@ -3,8 +3,8 @@ title: "Multica：把 AI Agent 变成真正的队友"
 description: "把 AI Agent 变成真正的队友 · multica-ai/multica · ⭐ 62k"
 pubDate: "2026-04-18"
 heroImage: "/images/notes/multica-ai-multica/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [111期](https://www.bilibili.com/video/BV1b1dLBAEpR)（UP主：IT咖啡馆 · 2026-04-18）

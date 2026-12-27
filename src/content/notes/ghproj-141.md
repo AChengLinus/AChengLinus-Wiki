@@ -3,8 +3,8 @@ title: "awesome-codex-skills：Codex 技能生态精选"
 description: "Codex 技能生态精选 · ComposioHQ/awesome-codex-skills · ⭐ 18k"
 pubDate: "2026-05-02"
 heroImage: "/images/notes/composiohq-awesome-codex-skills/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "AI"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [113期](https://www.bilibili.com/video/BV1GcR3B9EuN)（UP主：IT咖啡馆 · 2026-05-02）

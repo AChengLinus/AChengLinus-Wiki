@@ -3,8 +3,8 @@ title: "Apollo-11：人类首次登月的原始源代码"
 description: "人类首次登月的原始源代码 · chrislgarry/Apollo-11 · ⭐ 78k"
 pubDate: "2026-04-25"
 heroImage: "/images/notes/chrislgarry-apollo-11/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "系统工具", "编程工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "系统工具", "编程工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [112期](https://www.bilibili.com/video/BV13XoDBuE71)（UP主：IT咖啡馆 · 2026-04-25）

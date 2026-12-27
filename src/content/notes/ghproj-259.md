@@ -3,8 +3,8 @@ title: "Sure：可以自己部署的个人财务账本"
 description: "可以自己部署的个人财务账本 · we-promise/sure · ⭐ 20k"
 pubDate: "2026-11-21"
 heroImage: "/images/notes/we-promise-sure/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报"]
+badge: "知识库"
+tags: ["知识库"]
 ---
 
 > 📺 出自 GitHub 一周热点 [139期](https://www.bilibili.com/video/BV1LeyazLEKJ)（UP主：IT咖啡馆 · 2026-11-21）

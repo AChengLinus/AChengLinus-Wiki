@@ -3,8 +3,8 @@ title: "cherry-studio：AI 助手平台"
 description: "AI 助手平台 · CherryHQ/cherry-studio · ⭐ 55k"
 pubDate: "2025-03-02"
 heroImage: "/images/notes/cherryhq-cherry-studio/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "网络"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "网络"]
 ---
 
 > 📺 出自 GitHub 一周热点 [63期](https://www.bilibili.com/video/BV13Y9FYfEN6)（UP主：IT咖啡馆 · 2025-03-02）

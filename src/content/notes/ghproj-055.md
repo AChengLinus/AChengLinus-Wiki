@@ -3,8 +3,8 @@ title: "next-ai-draw-io：AI画架构图"
 description: "AI画架构图 · DayuanJiang/next-ai-draw-io · ⭐ 38k"
 pubDate: "2025-12-14"
 heroImage: "/images/notes/dayuanjiang-next-ai-draw-io/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [97期](https://www.bilibili.com/video/BV12jmeBxEw3)（UP主：IT咖啡馆 · 2025-12-14）

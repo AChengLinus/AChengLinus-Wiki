@@ -3,8 +3,8 @@ title: "Argus：现代化的 Windows 任务管理器"
 description: "现代化的 Windows 任务管理器 · Ray-lea/Argus · ⭐ 39k"
 pubDate: "2026-12-26"
 heroImage: "/images/notes/ray-lea-argus/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "系统工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "系统工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [143期](https://www.bilibili.com/video/BV11dSgzEEtt)（UP主：IT咖啡馆 · 2026-12-26）

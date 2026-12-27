@@ -2,8 +2,8 @@
 title: "DeepSeek-V4-Pro：DeepSeek最新旗舰大模型"
 description: "DeepSeek最新旗舰大模型"
 pubDate: "2026-04-25"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [112期](https://www.bilibili.com/video/BV13XoDBuE71)（UP主：IT咖啡馆 · 2026-04-25）

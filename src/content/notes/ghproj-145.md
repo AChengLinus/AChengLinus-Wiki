@@ -3,8 +3,8 @@ title: "DocuSeal：开源电子签"
 description: "开源电子签 · docusealco/docuseal · ⭐ 19k"
 pubDate: "2026-05-16"
 heroImage: "/images/notes/docusealco-docuseal/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "效率工具", "AI"]
+badge: "知识库"
+tags: ["知识库", "效率工具", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [114期](https://www.bilibili.com/video/BV1h5L364Ezv)（UP主：IT咖啡馆 · 2026-05-16）

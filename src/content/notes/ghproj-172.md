@@ -3,8 +3,8 @@ title: "DeepSpec：DeepSeek 的推理加速框架"
 description: "DeepSeek 的推理加速框架 · deepseek-ai/DeepSpec · ⭐ 7.4k"
 pubDate: "2026-07-04"
 heroImage: "/images/notes/deepseek-ai-deepspec/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "网络"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "网络"]
 ---
 
 > 📺 出自 GitHub 一周热点 [121期](https://www.bilibili.com/video/BV19SMF67EoZ)（UP主：IT咖啡馆 · 2026-07-04）

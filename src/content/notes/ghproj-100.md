@@ -3,8 +3,8 @@ title: "voicebox：本地语音克隆工具"
 description: "本地语音克隆工具 · jamiepine/voicebox · ⭐ 64k"
 pubDate: "2026-02-28"
 heroImage: "/images/notes/jamiepine-voicebox/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "音视频", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "音视频", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [105期](https://www.bilibili.com/video/BV1FsAbz6EjX)（UP主：IT咖啡馆 · 2026-02-28）

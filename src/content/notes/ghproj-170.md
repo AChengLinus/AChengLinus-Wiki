@@ -3,8 +3,8 @@ title: "codebase-memory-mcp：代码库记忆 MCP"
 description: "代码库记忆 MCP · DeusData/codebase-memory-mcp · ⭐ 50k"
 pubDate: "2026-06-27"
 heroImage: "/images/notes/deusdata-codebase-memory-mcp/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [120期](https://www.bilibili.com/video/BV1eH7n68EUm)（UP主：IT咖啡馆 · 2026-06-27）

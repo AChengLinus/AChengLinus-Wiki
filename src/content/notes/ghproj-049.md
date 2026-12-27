@@ -3,8 +3,8 @@ title: "HunyuanVideo：腾讯的视频生成模型"
 description: "腾讯的视频生成模型 · Tencent-Hunyuan/HunyuanVideo · ⭐ 13k"
 pubDate: "2025-12-06"
 heroImage: "/images/notes/tencent-hunyuan-hunyuanvideo/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "音视频", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "音视频", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [96期](https://www.bilibili.com/video/BV17K2sBEEUR)（UP主：IT咖啡馆 · 2025-12-06）

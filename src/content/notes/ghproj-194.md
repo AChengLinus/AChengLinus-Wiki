@@ -3,8 +3,8 @@ title: "ai-agent-book：《深入理解 AI Agent：设计原理与工程实践�
 description: "《深入理解 AI Agent：设计原理与工程实践》 · bojieli/ai-agent-book · ⭐ 62k"
 pubDate: "2026-08-01"
 heroImage: "/images/notes/bojieli-ai-agent-book/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [125期](https://www.bilibili.com/video/BV1tZG36jEHe)（UP主：IT咖啡馆 · 2026-08-01）

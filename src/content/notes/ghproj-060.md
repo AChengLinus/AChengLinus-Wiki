@@ -3,8 +3,8 @@ title: "WeKnora：文档理解检索框架"
 description: "文档理解检索框架 · Tencent/WeKnora · ⭐ 40k"
 pubDate: "2025-12-21"
 heroImage: "/images/notes/tencent-weknora/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [98期](https://www.bilibili.com/video/BV1Rjq2BmEpc)（UP主：IT咖啡馆 · 2025-12-21）

@@ -3,8 +3,8 @@ title: "ui-ux-pro-max-skill：专业设计agent skill"
 description: "专业设计agent skill · nextlevelbuilder/ui-ux-pro-max-skill · ⭐ 173k"
 pubDate: "2026-01-24"
 heroImage: "/images/notes/nextlevelbuilder-ui-ux-pro-max-skill/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "设计", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "设计", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [101期](https://www.bilibili.com/video/BV1fqzrB1Enm)（UP主：IT咖啡馆 · 2026-01-24）

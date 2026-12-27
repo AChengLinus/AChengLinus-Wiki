@@ -3,8 +3,8 @@ title: "AI Pose Gallery 中文版：AI姿势参考图库"
 description: "AI姿势参考图库 · anhao/ai-pose-gallery-zh · ⭐ 11k"
 pubDate: "2026-10-31"
 heroImage: "/images/notes/anhao-ai-pose-gallery-zh/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [136期](https://www.bilibili.com/video/BV13Txz6wE3o)（UP主：IT咖啡馆 · 2026-10-31）

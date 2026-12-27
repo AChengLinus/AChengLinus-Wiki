@@ -3,8 +3,8 @@ title: "MOSS-Transcribe-Diarize：长音频多说话人转写与分离模型"
 description: "长音频多说话人转写与分离模型 · OpenMOSS/MOSS-Transcribe-Diarize · ⭐ 2.4k"
 pubDate: "2026-07-18"
 heroImage: "/images/notes/openmoss-moss-transcribe-diarize/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "音视频", "AI"]
+badge: "知识库"
+tags: ["知识库", "音视频", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [123期](https://www.bilibili.com/video/BV11WNo6DErc)（UP主：IT咖啡馆 · 2026-07-18）

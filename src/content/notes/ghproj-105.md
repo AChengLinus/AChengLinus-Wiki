@@ -3,8 +3,8 @@ title: "RuView：WiFi 感知人体活动"
 description: "WiFi 感知人体活动 · ruvnet/RuView · ⭐ 111k"
 pubDate: "2026-03-07"
 heroImage: "/images/notes/ruvnet-ruview/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "安全", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "安全", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [106期](https://www.bilibili.com/video/BV1kZPYz4EMc)（UP主：IT咖啡馆 · 2026-03-07）

@@ -3,8 +3,8 @@ title: "Janus-Pro：deepseek的多模态模型"
 description: "deepseek的多模态模型 · deepseek-ai/Janus · ⭐ 18k"
 pubDate: "2025-02-09"
 heroImage: "/images/notes/deepseek-ai-janus/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [60期](https://www.bilibili.com/video/BV1PFN1euE5x)（UP主：IT咖啡馆 · 2025-02-09）

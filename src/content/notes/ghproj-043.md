@@ -3,8 +3,8 @@ title: "Memori：AI 记忆系统"
 description: "AI 记忆系统 · MemoriLabs/Memori · ⭐ 19k"
 pubDate: "2025-11-29"
 heroImage: "/images/notes/memorilabs-memori/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "系统工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "系统工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [95期](https://www.bilibili.com/video/BV1EVSLBYEJe)（UP主：IT咖啡馆 · 2025-11-29）

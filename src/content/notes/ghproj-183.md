@@ -3,8 +3,8 @@ title: "awesome-design-md：DESIGN.md 设计系统资源合集"
 description: "DESIGN.md 设计系统资源合集 · VoltAgent/awesome-design-md · ⭐ 147k"
 pubDate: "2026-07-18"
 heroImage: "/images/notes/voltagent-awesome-design-md/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "设计", "编程工具", "AI"]
+badge: "知识库"
+tags: ["知识库", "设计", "编程工具", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [123期](https://www.bilibili.com/video/BV11WNo6DErc)（UP主：IT咖啡馆 · 2026-07-18）

@@ -3,8 +3,8 @@ title: "carbon：精美源码图片生成工具"
 description: "精美源码图片生成工具 · carbon-app/carbon · ⭐ 36k"
 pubDate: "2026-02-28"
 heroImage: "/images/notes/carbon-app-carbon/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "设计"]
+badge: "知识库"
+tags: ["知识库", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [105期](https://www.bilibili.com/video/BV1FsAbz6EjX)（UP主：IT咖啡馆 · 2026-02-28）

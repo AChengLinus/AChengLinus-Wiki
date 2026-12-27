@@ -3,8 +3,8 @@ title: "SuperSplat：3D Gaussian Splat 在线编辑器"
 description: "3D Gaussian Splat 在线编辑器 · playcanvas/supersplat · ⭐ 11k"
 pubDate: "2026-05-16"
 heroImage: "/images/notes/playcanvas-supersplat/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "游戏3D", "编程工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "游戏3D", "编程工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [114期](https://www.bilibili.com/video/BV1h5L364Ezv)（UP主：IT咖啡馆 · 2026-05-16）

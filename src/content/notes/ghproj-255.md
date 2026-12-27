@@ -3,8 +3,8 @@ title: "T3 Code：跨设备多 Agent 编程工作台"
 description: "跨设备多 Agent 编程工作台 · pingdotgg/t3code · ⭐ 113k"
 pubDate: "2026-11-14"
 heroImage: "/images/notes/pingdotgg-t3code/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [138期](https://www.bilibili.com/video/BV185sG6UEpn)（UP主：IT咖啡馆 · 2026-11-14）

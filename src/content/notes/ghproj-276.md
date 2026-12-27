@@ -3,8 +3,8 @@ title: "Context Mode：编程 Agent 的上下文管理插件"
 description: "编程 Agent 的上下文管理插件 · mksglu/context-mode · ⭐ 45k"
 pubDate: "2026-12-19"
 heroImage: "/images/notes/mksglu-context-mode/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [142期](https://www.bilibili.com/video/BV1WiUvzLE1o)（UP主：IT咖啡馆 · 2026-12-19）

@@ -3,8 +3,8 @@ title: "PhotoGIMP：把 GIMP 改造成 Photoshop 风格的补丁"
 description: "把 GIMP 改造成 Photoshop 风格的补丁 · Diolinux/PhotoGIMP · ⭐ 19k"
 pubDate: "2026-07-11"
 heroImage: "/images/notes/diolinux-photogimp/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报"]
+badge: "知识库"
+tags: ["知识库"]
 ---
 
 > 📺 出自 GitHub 一周热点 [122期](https://www.bilibili.com/video/BV1DEN46kEBS)（UP主：IT咖啡馆 · 2026-07-11）

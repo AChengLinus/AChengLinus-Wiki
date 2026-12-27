@@ -3,8 +3,8 @@ title: "ai-job-search：基于 Claude Code 的 AI 求职工作流"
 description: "基于 Claude Code 的 AI 求职工作流 · MadsLorentzen/ai-job-search · ⭐ 77k"
 pubDate: "2026-07-11"
 heroImage: "/images/notes/madslorentzen-ai-job-search/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [122期](https://www.bilibili.com/video/BV1DEN46kEBS)（UP主：IT咖啡馆 · 2026-07-11）

@@ -3,8 +3,8 @@ title: "MagicMirror²：模块化智能镜子"
 description: "模块化智能镜子 · MagicMirrorOrg/MagicMirror · ⭐ 24k"
 pubDate: "2025-11-15"
 heroImage: "/images/notes/magicmirrororg-magicmirror/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报"]
+badge: "知识库"
+tags: ["知识库"]
 ---
 
 > 📺 出自 GitHub 一周热点 [94期](https://www.bilibili.com/video/BV1eUC1BbEj2)（UP主：IT咖啡馆 · 2025-11-15）

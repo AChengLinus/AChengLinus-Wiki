@@ -3,8 +3,8 @@ title: "NoteDiscovery：笔记和知识库系统"
 description: "笔记和知识库系统 · gamosoft/NoteDiscovery · ⭐ 2.9k"
 pubDate: "2025-12-06"
 heroImage: "/images/notes/gamosoft-notediscovery/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "效率工具", "系统工具", "AI"]
+badge: "知识库"
+tags: ["知识库", "效率工具", "系统工具", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [96期](https://www.bilibili.com/video/BV17K2sBEEUR)（UP主：IT咖啡馆 · 2025-12-06）

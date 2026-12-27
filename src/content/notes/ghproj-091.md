@@ -3,8 +3,8 @@ title: "ChatLab：聊天记录分析工具"
 description: "聊天记录分析工具 · ChatLab/ChatLab · ⭐ 7.8k"
 pubDate: "2026-02-08"
 heroImage: "/images/notes/chatlab-chatlab/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [103期](https://www.bilibili.com/video/BV1spFxzYE4d)（UP主：IT咖啡馆 · 2026-02-08）

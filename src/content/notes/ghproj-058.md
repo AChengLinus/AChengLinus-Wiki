@@ -3,8 +3,8 @@ title: "kaiju：GO语言的游戏引擎"
 description: "GO语言的游戏引擎 · KaijuEngine/kaiju · ⭐ 4.8k"
 pubDate: "2025-12-14"
 heroImage: "/images/notes/kaijuengine-kaiju/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "游戏3D", "AI", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "游戏3D", "AI", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [97期](https://www.bilibili.com/video/BV12jmeBxEw3)（UP主：IT咖啡馆 · 2025-12-14）

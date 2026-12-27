@@ -3,8 +3,8 @@ title: "macro：开源团队工作台与团队级记忆系统"
 description: "开源团队工作台与团队级记忆系统 · macro-inc/macro · ⭐ 7.2k"
 pubDate: "2026-08-15"
 heroImage: "/images/notes/macro-inc-macro/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "效率工具", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "效率工具", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [127期](https://www.bilibili.com/video/BV1xHgg6NEJA)（UP主：IT咖啡馆 · 2026-08-15）

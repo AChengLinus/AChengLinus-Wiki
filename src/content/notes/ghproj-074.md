@@ -3,8 +3,8 @@ title: "TARS：AI操作电脑"
 description: "AI操作电脑 · bytedance/UI-TARS-desktop · ⭐ 40k"
 pubDate: "2026-01-17"
 heroImage: "/images/notes/bytedance-ui-tars-desktop/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [100期](https://www.bilibili.com/video/BV1TDrSBoESB)（UP主：IT咖啡馆 · 2026-01-17）

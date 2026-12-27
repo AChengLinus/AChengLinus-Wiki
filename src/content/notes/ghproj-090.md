@@ -3,8 +3,8 @@ title: "beads：编程智能体的记忆工具"
 description: "编程智能体的记忆工具 · gastownhall/beads · ⭐ 30k"
 pubDate: "2026-02-08"
 heroImage: "/images/notes/gastownhall-beads/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [103期](https://www.bilibili.com/video/BV1spFxzYE4d)（UP主：IT咖啡馆 · 2026-02-08）

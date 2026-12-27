@@ -3,8 +3,8 @@ title: "Laya：面向结构化决策的开源模型"
 description: "面向结构化决策的开源模型 · NandhaKishorM/laya · ⭐ 37k"
 pubDate: "2026-09-26"
 heroImage: "/images/notes/nandhakishorm-laya/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [132期](https://www.bilibili.com/video/BV15Mh96xEZH)（UP主：IT咖啡馆 · 2026-09-26）

@@ -3,8 +3,8 @@ title: "English-level-up-tips：离谱的英语学习指南"
 description: "离谱的英语学习指南 · byoungd/English-level-up-tips · ⭐ 72k"
 pubDate: "2026-06-06"
 heroImage: "/images/notes/byoungd-english-level-up-tips/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [117期](https://www.bilibili.com/video/BV1rB7U6pE9A)（UP主：IT咖啡馆 · 2026-06-06）

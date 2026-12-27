@@ -3,8 +3,8 @@ title: "pentagi：AI 渗透测试系统"
 description: "AI 渗透测试系统 · vxcontrol/pentagi · ⭐ 37k"
 pubDate: "2026-02-28"
 heroImage: "/images/notes/vxcontrol-pentagi/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "安全", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "安全", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [105期](https://www.bilibili.com/video/BV1FsAbz6EjX)（UP主：IT咖啡馆 · 2026-02-28）

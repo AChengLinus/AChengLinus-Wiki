@@ -3,8 +3,8 @@ title: "deer-flow：多智能体框架"
 description: "多智能体框架 · bytedance/deer-flow · ⭐ 87k"
 pubDate: "2026-03-07"
 heroImage: "/images/notes/bytedance-deer-flow/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [106期](https://www.bilibili.com/video/BV1kZPYz4EMc)（UP主：IT咖啡馆 · 2026-03-07）

@@ -3,8 +3,8 @@ title: "OpenUI：AI 的生成式 UI框架"
 description: "AI 的生成式 UI框架 · thesysdev/openui · ⭐ 27k"
 pubDate: "2026-12-12"
 heroImage: "/images/notes/thesysdev-openui/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [141期](https://www.bilibili.com/video/BV18GyPzdEiH)（UP主：IT咖啡馆 · 2026-12-12）

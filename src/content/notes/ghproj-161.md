@@ -3,8 +3,8 @@ title: "Planning-with-Files：AI Agent 持久化规划工具"
 description: "AI Agent 持久化规划工具 · OthmanAdi/planning-with-files · ⭐ 29k"
 pubDate: "2026-06-13"
 heroImage: "/images/notes/othmanadi-planning-with-files/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [118期](https://www.bilibili.com/video/BV1w9J56wEu5)（UP主：IT咖啡馆 · 2026-06-13）

@@ -3,8 +3,8 @@ title: "Qwen3.5：qwen最新模型"
 description: "qwen最新模型 · QwenLM/Qwen3.8 · ⭐ 4.6k"
 pubDate: "2026-02-28"
 heroImage: "/images/notes/qwenlm-qwen3.8/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [105期](https://www.bilibili.com/video/BV1FsAbz6EjX)（UP主：IT咖啡馆 · 2026-02-28）

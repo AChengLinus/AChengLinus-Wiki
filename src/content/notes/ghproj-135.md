@@ -3,8 +3,8 @@ title: "FinceptTerminal：免费开源的金融终端"
 description: "免费开源的金融终端 · Fincept-Corporation/FinceptTerminal · ⭐ 35k"
 pubDate: "2026-04-25"
 heroImage: "/images/notes/fincept-corporation-finceptterminal/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [112期](https://www.bilibili.com/video/BV13XoDBuE71)（UP主：IT咖啡馆 · 2026-04-25）

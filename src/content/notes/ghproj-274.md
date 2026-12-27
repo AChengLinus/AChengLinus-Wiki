@@ -3,8 +3,8 @@ title: "Decepticon：多 Agent 协作的红队安全评估框架"
 description: "多 Agent 协作的红队安全评估框架 · BitterSecurity/Decepticon · ⭐ 24k"
 pubDate: "2026-12-19"
 heroImage: "/images/notes/bittersecurity-decepticon/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "安全", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "安全", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [142期](https://www.bilibili.com/video/BV1WiUvzLE1o)（UP主：IT咖啡馆 · 2026-12-19）

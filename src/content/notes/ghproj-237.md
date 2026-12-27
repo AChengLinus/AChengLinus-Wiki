@@ -3,8 +3,8 @@ title: "REA：让 Agent 逆向分析一切软件的工具"
 description: "让 Agent 逆向分析一切软件的工具 · morluto/rea · ⭐ 512k"
 pubDate: "2026-10-11"
 heroImage: "/images/notes/morluto-rea/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "数据", "安全"]
+badge: "知识库"
+tags: ["知识库", "AI", "数据", "安全"]
 ---
 
 > 📺 出自 GitHub 一周热点 [134期](https://www.bilibili.com/video/BV1Mbp76oESC)（UP主：IT咖啡馆 · 2026-10-11）

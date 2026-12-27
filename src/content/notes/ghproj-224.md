@@ -3,8 +3,8 @@ title: "Tinycast：原生 macOS 启动器"
 description: "原生 macOS 启动器 · abue-ammar/tinycast · ⭐ 11k"
 pubDate: "2026-09-19"
 heroImage: "/images/notes/abue-ammar-tinycast/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "系统工具", "效率工具", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "系统工具", "效率工具", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [131期](https://www.bilibili.com/video/BV152eS69EX4)（UP主：IT咖啡馆 · 2026-09-19）

@@ -3,8 +3,8 @@ title: "Qwen2.5-VL：Qwen2.5的视觉模型"
 description: "Qwen2.5的视觉模型 · QwenLM/Qwen2.5-VL · ⭐ 20k"
 pubDate: "2025-02-09"
 heroImage: "/images/notes/qwenlm-qwen2.5-vl/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [60期](https://www.bilibili.com/video/BV1PFN1euE5x)（UP主：IT咖啡馆 · 2025-02-09）

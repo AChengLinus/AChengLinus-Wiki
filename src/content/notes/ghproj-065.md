@@ -3,8 +3,8 @@ title: "cosmic：linux桌面环境"
 description: "linux桌面环境 · pop-os/cosmic-epoch · ⭐ 7.2k"
 pubDate: "2025-12-21"
 heroImage: "/images/notes/pop-os-cosmic-epoch/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "系统工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "系统工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [98期](https://www.bilibili.com/video/BV1Rjq2BmEpc)（UP主：IT咖啡馆 · 2025-12-21）

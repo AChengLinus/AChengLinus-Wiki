@@ -3,8 +3,8 @@ title: "ziwei-doushu：中国传统命理学工具"
 description: "中国传统命理学工具 · Renhuai123/ziwei-doushu · ⭐ 22k"
 pubDate: "2026-11-14"
 heroImage: "/images/notes/renhuai123-ziwei-doushu/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "效率工具", "数据", "游戏3D"]
+badge: "知识库"
+tags: ["知识库", "效率工具", "数据", "游戏3D"]
 ---
 
 > 📺 出自 GitHub 一周热点 [138期](https://www.bilibili.com/video/BV185sG6UEpn)（UP主：IT咖啡馆 · 2026-11-14）

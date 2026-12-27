@@ -3,8 +3,8 @@ title: "Claude-BugHunter：安全研究的Claude Code技能包"
 description: "安全研究的Claude Code技能包 · elementalsouls/Claude-BugHunter · ⭐ 41k"
 pubDate: "2026-11-28"
 heroImage: "/images/notes/elementalsouls-claude-bughunter/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "安全", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "安全", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [140期](https://www.bilibili.com/video/BV1pz1tzJE2p)（UP主：IT咖啡馆 · 2026-11-28）

@@ -3,8 +3,8 @@ title: "andrej-karpathy-skills：Karpathy 亲授的 Claude Code 使用秘籍"
 description: "Karpathy 亲授的 Claude Code 使用秘籍 · forrestchang/andrej-karpathy-skills · ⭐ 243k"
 pubDate: "2026-04-18"
 heroImage: "/images/notes/forrestchang-andrej-karpathy-skills/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [111期](https://www.bilibili.com/video/BV1b1dLBAEpR)（UP主：IT咖啡馆 · 2026-04-18）

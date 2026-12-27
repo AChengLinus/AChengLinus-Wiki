@@ -3,8 +3,8 @@ title: "zeroclaw：Rust 版openclaw替代"
 description: "Rust 版openclaw替代 · zeroclaw-labs/zeroclaw · ⭐ 34k"
 pubDate: "2026-02-28"
 heroImage: "/images/notes/zeroclaw-labs-zeroclaw/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [105期](https://www.bilibili.com/video/BV1FsAbz6EjX)（UP主：IT咖啡馆 · 2026-02-28）

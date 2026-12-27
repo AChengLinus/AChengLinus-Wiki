@@ -3,8 +3,8 @@ title: "OmniRoute：免费 AI 网关与多模型路由代理"
 description: "免费 AI 网关与多模型路由代理 · diegosouzapw/OmniRoute · ⭐ 97k"
 pubDate: "2026-07-25"
 heroImage: "/images/notes/diegosouzapw-omniroute/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "网络"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "网络"]
 ---
 
 > 📺 出自 GitHub 一周热点 [124期](https://www.bilibili.com/video/BV15s3K66EmB)（UP主：IT咖啡馆 · 2026-07-25）

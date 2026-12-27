@@ -3,8 +3,8 @@ title: "Milvus：向量数据库"
 description: "向量数据库 · milvus-io/milvus · ⭐ 47k"
 pubDate: "2025-11-29"
 heroImage: "/images/notes/milvus-io-milvus/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "数据", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "数据", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [95期](https://www.bilibili.com/video/BV1EVSLBYEJe)（UP主：IT咖啡馆 · 2025-11-29）

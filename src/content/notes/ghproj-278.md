@@ -3,8 +3,8 @@ title: "GNM：谷歌开源的 3D 数字人模型"
 description: "谷歌开源的 3D 数字人模型 · google/GNM · ⭐ 10k"
 pubDate: "2026-12-26"
 heroImage: "/images/notes/google-gnm/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "游戏3D", "AI"]
+badge: "知识库"
+tags: ["知识库", "游戏3D", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [143期](https://www.bilibili.com/video/BV11dSgzEEtt)（UP主：IT咖啡馆 · 2026-12-26）

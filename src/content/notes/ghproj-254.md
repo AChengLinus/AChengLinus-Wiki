@@ -3,8 +3,8 @@ title: "OpenMausBot：开源版Grok Bot"
 description: "开源版Grok Bot · milind-soni/OpenMausBot · ⭐ 33k"
 pubDate: "2026-11-14"
 heroImage: "/images/notes/milind-soni-openmausbot/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "系统工具", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "系统工具", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [138期](https://www.bilibili.com/video/BV185sG6UEpn)（UP主：IT咖啡馆 · 2026-11-14）

@@ -3,8 +3,8 @@ title: "HowToCook：程序员在家做饭方法指南"
 description: "程序员在家做饭方法指南 · Anduin2017/HowToCook · ⭐ 105k"
 pubDate: "2025-04-26"
 heroImage: "/images/notes/anduin2017-howtocook/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [70期](https://www.bilibili.com/video/BV1wZLjzkE29)（UP主：IT咖啡馆 · 2025-04-26）

@@ -3,8 +3,8 @@ title: "data-formulator：AI数据可视化工具"
 description: "AI数据可视化工具 · microsoft/data-formulator · ⭐ 18k"
 pubDate: "2025-02-16"
 heroImage: "/images/notes/microsoft-data-formulator/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [61期](https://www.bilibili.com/video/BV1feA3eFEJo)（UP主：IT咖啡馆 · 2025-02-16）

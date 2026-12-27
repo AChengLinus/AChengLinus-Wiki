@@ -3,8 +3,8 @@ title: "jellyfin-desktop：jellyfin桌面端"
 description: "jellyfin桌面端 · jellyfin/jellyfin-desktop · ⭐ 6.2k"
 pubDate: "2025-12-21"
 heroImage: "/images/notes/jellyfin-jellyfin-desktop/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [98期](https://www.bilibili.com/video/BV1Rjq2BmEpc)（UP主：IT咖啡馆 · 2025-12-21）

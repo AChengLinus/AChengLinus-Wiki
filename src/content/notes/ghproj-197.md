@@ -3,8 +3,8 @@ title: "pdf-inspector：Firecrawl 开源的快速 PDF 分类与抽取工具"
 description: "Firecrawl 开源的快速 PDF 分类与抽取工具 · firecrawl/pdf-inspector · ⭐ 20k"
 pubDate: "2026-08-08"
 heroImage: "/images/notes/firecrawl-pdf-inspector/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [126期](https://www.bilibili.com/video/BV1nfuT6EELu)（UP主：IT咖啡馆 · 2026-08-08）

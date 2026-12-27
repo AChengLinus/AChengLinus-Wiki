@@ -3,8 +3,8 @@ title: "CodeGraph：给编程Agent装上知识引擎"
 description: "给编程Agent装上知识引擎 · colbymchenry/codegraph · ⭐ 81k"
 pubDate: "2026-05-23"
 heroImage: "/images/notes/colbymchenry-codegraph/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "游戏3D"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "游戏3D"]
 ---
 
 > 📺 出自 GitHub 一周热点 [115期](https://www.bilibili.com/video/BV17pGq6KECD)（UP主：IT咖啡馆 · 2026-05-23）

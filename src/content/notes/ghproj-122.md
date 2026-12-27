@@ -2,8 +2,8 @@
 title: "Gemma4：谷歌最新开源模型"
 description: "谷歌最新开源模型"
 pubDate: "2026-04-04"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [109期](https://www.bilibili.com/video/BV1M1DNBRE5K)（UP主：IT咖啡馆 · 2026-04-04）

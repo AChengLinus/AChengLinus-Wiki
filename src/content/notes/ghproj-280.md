@@ -3,8 +3,8 @@ title: "Cinetic：让 AI 用代码做动画的 Skill"
 description: "让 AI 用代码做动画的 Skill · Leonxlnx/cinetic · ⭐ 14k"
 pubDate: "2026-12-26"
 heroImage: "/images/notes/leonxlnx-cinetic/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [143期](https://www.bilibili.com/video/BV11dSgzEEtt)（UP主：IT咖啡馆 · 2026-12-26）

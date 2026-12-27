@@ -3,8 +3,8 @@ title: "fizzy：看板工具"
 description: "看板工具 · basecamp/fizzy · ⭐ 8.3k"
 pubDate: "2025-12-14"
 heroImage: "/images/notes/basecamp-fizzy/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "效率工具", "AI"]
+badge: "知识库"
+tags: ["知识库", "效率工具", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [97期](https://www.bilibili.com/video/BV12jmeBxEw3)（UP主：IT咖啡馆 · 2025-12-14）

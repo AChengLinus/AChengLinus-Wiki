@@ -3,8 +3,8 @@ title: "omlx：为 Mac 优化的 LLM 推理工具"
 description: "为 Mac 优化的 LLM 推理工具 · jundot/omlx · ⭐ 26k"
 pubDate: "2026-08-22"
 heroImage: "/images/notes/jundot-omlx/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "系统工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "系统工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [128期](https://www.bilibili.com/video/BV1jz8C6hEz5)（UP主：IT咖啡馆 · 2026-08-22）

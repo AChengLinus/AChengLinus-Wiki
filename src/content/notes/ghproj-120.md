@@ -3,8 +3,8 @@ title: "Pretext：纯 TS 的文本测量与排版引擎"
 description: "纯 TS 的文本测量与排版引擎 · chenglou/pretext · ⭐ 51k"
 pubDate: "2026-04-04"
 heroImage: "/images/notes/chenglou-pretext/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "游戏3D", "设计"]
+badge: "知识库"
+tags: ["知识库", "游戏3D", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [109期](https://www.bilibili.com/video/BV1M1DNBRE5K)（UP主：IT咖啡馆 · 2026-04-04）

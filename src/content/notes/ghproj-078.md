@@ -3,8 +3,8 @@ title: "Githubweekly：Github一周热点"
 description: "Github一周热点 · itcoffee66/githubweekly · ⭐ 1.1k"
 pubDate: "2026-01-24"
 heroImage: "/images/notes/itcoffee66-githubweekly/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "音视频"]
+badge: "知识库"
+tags: ["知识库", "音视频"]
 ---
 
 > 📺 出自 GitHub 一周热点 [101期](https://www.bilibili.com/video/BV1fqzrB1Enm)（UP主：IT咖啡馆 · 2026-01-24）

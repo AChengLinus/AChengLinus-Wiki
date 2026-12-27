@@ -3,8 +3,8 @@ title: "Warp：AI 终端工具"
 description: "AI 终端工具 · warpdotdev/warp · ⭐ 66k"
 pubDate: "2026-05-02"
 heroImage: "/images/notes/warpdotdev-warp/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "AI", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "AI", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [113期](https://www.bilibili.com/video/BV1GcR3B9EuN)（UP主：IT咖啡馆 · 2026-05-02）

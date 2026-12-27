@@ -3,8 +3,8 @@ title: "Hackingtool：一站式黑客工具箱"
 description: "一站式黑客工具箱 · Z4nzu/hackingtool · ⭐ 83k"
 pubDate: "2026-05-02"
 heroImage: "/images/notes/z4nzu-hackingtool/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "安全", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "安全", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [113期](https://www.bilibili.com/video/BV1GcR3B9EuN)（UP主：IT咖啡馆 · 2026-05-02）

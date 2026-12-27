@@ -3,8 +3,8 @@ title: "metabase：开源BI工具"
 description: "开源BI工具 · metabase/metabase · ⭐ 51k"
 pubDate: "2025-02-09"
 heroImage: "/images/notes/metabase-metabase/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "数据", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "数据", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [60期](https://www.bilibili.com/video/BV1PFN1euE5x)（UP主：IT咖啡馆 · 2025-02-09）

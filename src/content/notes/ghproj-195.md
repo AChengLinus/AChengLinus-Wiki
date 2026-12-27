@@ -3,8 +3,8 @@ title: "book-to-skill：把技术书变成Skill"
 description: "把技术书变成Skill · virgiliojr94/book-to-skill · ⭐ 41k"
 pubDate: "2026-08-01"
 heroImage: "/images/notes/virgiliojr94-book-to-skill/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [125期](https://www.bilibili.com/video/BV1tZG36jEHe)（UP主：IT咖啡馆 · 2026-08-01）

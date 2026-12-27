@@ -3,8 +3,8 @@ title: "Orca：并行 AI Agent 工作台"
 description: "并行 AI Agent 工作台 · stablyai/orca · ⭐ 215k"
 pubDate: "2026-07-18"
 heroImage: "/images/notes/stablyai-orca/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [123期](https://www.bilibili.com/video/BV11WNo6DErc)、[141期](https://www.bilibili.com/video/BV18GyPzdEiH)（UP主：IT咖啡馆 · 2026-07-18）

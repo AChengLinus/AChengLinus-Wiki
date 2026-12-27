@@ -3,8 +3,8 @@ title: "Meetily：本地优先的 AI 会议助手"
 description: "本地优先的 AI 会议助手 · Zackriya-Solutions/meetily · ⭐ 34k"
 pubDate: "2026-07-11"
 heroImage: "/images/notes/zackriya-solutions-meetily/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "系统工具", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "系统工具", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [122期](https://www.bilibili.com/video/BV1DEN46kEBS)（UP主：IT咖啡馆 · 2026-07-11）

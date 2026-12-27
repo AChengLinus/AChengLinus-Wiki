@@ -3,8 +3,8 @@ title: "pandas-ai：AI数据分析库"
 description: "AI数据分析库 · sinaptik-ai/pandas-ai · ⭐ 24k"
 pubDate: "2025-03-02"
 heroImage: "/images/notes/sinaptik-ai-pandas-ai/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [63期](https://www.bilibili.com/video/BV13Y9FYfEN6)（UP主：IT咖啡馆 · 2025-03-02）

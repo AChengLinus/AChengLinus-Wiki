@@ -3,8 +3,8 @@ title: "MiroThinker：开源的深度研究agent"
 description: "开源的深度研究agent · MiroMindAI/MiroThinker · ⭐ 8.5k"
 pubDate: "2026-01-17"
 heroImage: "/images/notes/miromindai-mirothinker/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [100期](https://www.bilibili.com/video/BV1TDrSBoESB)（UP主：IT咖啡馆 · 2026-01-17）

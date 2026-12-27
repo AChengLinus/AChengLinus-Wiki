@@ -3,8 +3,8 @@ title: "Embodied-AI-Guide：具身智能资料库"
 description: "具身智能资料库 · TianxingChen/Embodied-AI-Guide · ⭐ 17k"
 pubDate: "2025-12-14"
 heroImage: "/images/notes/tianxingchen-embodied-ai-guide/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "机器人", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "机器人", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [97期](https://www.bilibili.com/video/BV12jmeBxEw3)（UP主：IT咖啡馆 · 2025-12-14）

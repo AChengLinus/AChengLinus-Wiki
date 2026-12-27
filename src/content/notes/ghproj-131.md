@@ -3,8 +3,8 @@ title: "VoxCPM2：新一代 TTS 模型"
 description: "新一代 TTS 模型 · OpenBMB/VoxCPM · ⭐ 45k"
 pubDate: "2026-04-18"
 heroImage: "/images/notes/openbmb-voxcpm/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "音视频", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "音视频", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [111期](https://www.bilibili.com/video/BV1b1dLBAEpR)（UP主：IT咖啡馆 · 2026-04-18）

@@ -3,8 +3,8 @@ title: "hoppscotch：API调试工具"
 description: "API调试工具 · hoppscotch/hoppscotch · ⭐ 81k"
 pubDate: "2025-02-16"
 heroImage: "/images/notes/hoppscotch-hoppscotch/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "网络"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "网络"]
 ---
 
 > 📺 出自 GitHub 一周热点 [61期](https://www.bilibili.com/video/BV1feA3eFEJo)（UP主：IT咖啡馆 · 2025-02-16）

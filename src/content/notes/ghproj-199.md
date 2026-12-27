@@ -3,8 +3,8 @@ title: "reverse-skill：面向逆向和安全研究的 Skill 路由包"
 description: "面向逆向和安全研究的 Skill 路由包 · zhaoxuya520/reverse-skill · ⭐ 47k"
 pubDate: "2026-08-08"
 heroImage: "/images/notes/zhaoxuya520-reverse-skill/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "AI", "安全"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "AI", "安全"]
 ---
 
 > 📺 出自 GitHub 一周热点 [126期](https://www.bilibili.com/video/BV1nfuT6EELu)（UP主：IT咖啡馆 · 2026-08-08）

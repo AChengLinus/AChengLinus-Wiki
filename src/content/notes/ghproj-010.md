@@ -3,8 +3,8 @@ title: "lucide：开源图标库"
 description: "开源图标库 · lucide-icons/lucide · ⭐ 27k"
 pubDate: "2025-02-16"
 heroImage: "/images/notes/lucide-icons-lucide/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "设计", "编程工具", "游戏3D"]
+badge: "知识库"
+tags: ["知识库", "设计", "编程工具", "游戏3D"]
 ---
 
 > 📺 出自 GitHub 一周热点 [61期](https://www.bilibili.com/video/BV1feA3eFEJo)（UP主：IT咖啡馆 · 2025-02-16）

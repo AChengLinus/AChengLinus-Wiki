@@ -3,8 +3,8 @@ title: "langextract：提取非结构化文本的库"
 description: "提取非结构化文本的库 · google/langextract · ⭐ 40k"
 pubDate: "2026-01-31"
 heroImage: "/images/notes/google-langextract/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [102期](https://www.bilibili.com/video/BV1966CBLEKJ)（UP主：IT咖啡馆 · 2026-01-31）

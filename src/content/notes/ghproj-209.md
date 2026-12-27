@@ -3,8 +3,8 @@ title: "Switchyard：大模型路由工具"
 description: "大模型路由工具 · NVIDIA-NeMo/Switchyard · ⭐ 3.9k"
 pubDate: "2026-08-22"
 heroImage: "/images/notes/nvidia-nemo-switchyard/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [128期](https://www.bilibili.com/video/BV1jz8C6hEz5)（UP主：IT咖啡馆 · 2026-08-22）

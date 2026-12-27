@@ -3,8 +3,8 @@ title: "Page Agent：阿里出品的网页智能体"
 description: "阿里出品的网页智能体 · alibaba/page-agent · ⭐ 30k"
 pubDate: "2026-03-28"
 heroImage: "/images/notes/alibaba-page-agent/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "网络", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "网络", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [108期](https://www.bilibili.com/video/BV1LzXGBfE89)（UP主：IT咖啡馆 · 2026-03-28）

@@ -3,8 +3,8 @@ title: "exercises-dataset：1324 个健身动作数据集"
 description: "1324 个健身动作数据集 · hasaneyldrm/exercises-dataset · ⭐ 25k"
 pubDate: "2026-07-18"
 heroImage: "/images/notes/hasaneyldrm-exercises-dataset/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "数据", "AI", "设计"]
+badge: "知识库"
+tags: ["知识库", "数据", "AI", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [123期](https://www.bilibili.com/video/BV11WNo6DErc)（UP主：IT咖啡馆 · 2026-07-18）

@@ -3,8 +3,8 @@ title: "bitchat：去中心化离线聊天应用"
 description: "去中心化离线聊天应用 · permissionlesstech/bitchat · ⭐ 37k"
 pubDate: "2026-08-01"
 heroImage: "/images/notes/permissionlesstech-bitchat/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "数据", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "数据", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [125期](https://www.bilibili.com/video/BV1tZG36jEHe)（UP主：IT咖啡馆 · 2026-08-01）

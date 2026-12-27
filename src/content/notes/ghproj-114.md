@@ -3,8 +3,8 @@ title: "Everything Claude Code：Claude Code配置优化插件"
 description: "Claude Code配置优化插件 · affaan-m/everything-claude-code · ⭐ 330k"
 pubDate: "2026-03-28"
 heroImage: "/images/notes/affaan-m-everything-claude-code/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "安全"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "安全"]
 ---
 
 > 📺 出自 GitHub 一周热点 [108期](https://www.bilibili.com/video/BV1LzXGBfE89)（UP主：IT咖啡馆 · 2026-03-28）

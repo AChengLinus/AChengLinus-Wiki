@@ -3,8 +3,8 @@ title: "OpenManus：Manus开源实现"
 description: "Manus开源实现 · mannaandpoem/OpenManus · ⭐ 765"
 pubDate: "2025-03-09"
 heroImage: "/images/notes/mannaandpoem-openmanus/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报"]
+badge: "知识库"
+tags: ["知识库"]
 ---
 
 > 📺 出自 GitHub 一周热点 [64期](https://www.bilibili.com/video/BV1yZRWYXEvh)（UP主：IT咖啡馆 · 2025-03-09）

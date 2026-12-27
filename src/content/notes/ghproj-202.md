@@ -3,8 +3,8 @@ title: "diagram-design：给 AI Agent 使用的出版级图表设计 Skill"
 description: "给 AI Agent 使用的出版级图表设计 Skill · cathrynlavery/diagram-design · ⭐ 84k"
 pubDate: "2026-08-15"
 heroImage: "/images/notes/cathrynlavery-diagram-design/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [127期](https://www.bilibili.com/video/BV1xHgg6NEJA)（UP主：IT咖啡馆 · 2026-08-15）

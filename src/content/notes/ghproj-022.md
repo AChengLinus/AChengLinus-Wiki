@@ -3,8 +3,8 @@ title: "composio：AI Agent的工具集"
 description: "AI Agent的工具集 · ComposioHQ/composio · ⭐ 32k"
 pubDate: "2025-03-09"
 heroImage: "/images/notes/composiohq-composio/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "安全", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "安全", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [64期](https://www.bilibili.com/video/BV1yZRWYXEvh)（UP主：IT咖啡馆 · 2025-03-09）

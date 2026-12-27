@@ -3,8 +3,8 @@ title: "ai-engineering-from-scratch：从零手搓 AI 工程"
 description: "从零手搓 AI 工程 · rohitg00/ai-engineering-from-scratch · ⭐ 84k"
 pubDate: "2026-06-06"
 heroImage: "/images/notes/rohitg00-ai-engineering-from-scratch/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [117期](https://www.bilibili.com/video/BV1rB7U6pE9A)（UP主：IT咖啡馆 · 2026-06-06）

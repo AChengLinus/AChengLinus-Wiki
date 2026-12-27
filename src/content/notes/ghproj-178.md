@@ -3,8 +3,8 @@ title: "caveman：让 AI Agent 少说废话的 skill/plugin"
 description: "让 AI Agent 少说废话的 skill/plugin · JuliusBrussee/caveman · ⭐ 129k"
 pubDate: "2026-07-11"
 heroImage: "/images/notes/juliusbrussee-caveman/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "网络"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "网络"]
 ---
 
 > 📺 出自 GitHub 一周热点 [122期](https://www.bilibili.com/video/BV1DEN46kEBS)（UP主：IT咖啡馆 · 2026-07-11）

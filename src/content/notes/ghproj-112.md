@@ -3,8 +3,8 @@ title: "claude-hud：claude code插件"
 description: "claude code插件 · jarrodwatts/claude-hud · ⭐ 29k"
 pubDate: "2026-03-21"
 heroImage: "/images/notes/jarrodwatts-claude-hud/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [107期](https://www.bilibili.com/video/BV1ekwfz2EhS)（UP主：IT咖啡馆 · 2026-03-21）

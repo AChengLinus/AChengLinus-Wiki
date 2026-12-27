@@ -3,8 +3,8 @@ title: "agency-agents：AI代理事务所"
 description: "AI代理事务所 · msitarzewski/agency-agents · ⭐ 178k"
 pubDate: "2026-03-21"
 heroImage: "/images/notes/msitarzewski-agency-agents/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "游戏3D", "网络"]
+badge: "知识库"
+tags: ["知识库", "AI", "游戏3D", "网络"]
 ---
 
 > 📺 出自 GitHub 一周热点 [107期](https://www.bilibili.com/video/BV1ekwfz2EhS)（UP主：IT咖啡馆 · 2026-03-21）

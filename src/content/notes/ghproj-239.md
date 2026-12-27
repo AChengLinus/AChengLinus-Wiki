@@ -3,8 +3,8 @@ title: "openGym：可自部署的健身应用"
 description: "可自部署的健身应用 · DuarteSantos8/openGym · ⭐ 28k"
 pubDate: "2026-10-11"
 heroImage: "/images/notes/duartesantos8-opengym/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "安全", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "安全", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [134期](https://www.bilibili.com/video/BV1Mbp76oESC)（UP主：IT咖啡馆 · 2026-10-11）

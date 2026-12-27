@@ -3,8 +3,8 @@ title: "claude-mem：Claude Code 记忆插件"
 description: "Claude Code 记忆插件 · thedotmack/claude-mem · ⭐ 124k"
 pubDate: "2025-12-21"
 heroImage: "/images/notes/thedotmack-claude-mem/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [98期](https://www.bilibili.com/video/BV1Rjq2BmEpc)（UP主：IT咖啡馆 · 2025-12-21）

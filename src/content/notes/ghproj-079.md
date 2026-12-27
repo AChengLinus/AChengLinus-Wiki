@@ -3,8 +3,8 @@ title: "Eigent：开源cowork"
 description: "开源cowork · eigent-ai/eigent · ⭐ 16k"
 pubDate: "2026-01-24"
 heroImage: "/images/notes/eigent-ai-eigent/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [101期](https://www.bilibili.com/video/BV1fqzrB1Enm)（UP主：IT咖啡馆 · 2026-01-24）

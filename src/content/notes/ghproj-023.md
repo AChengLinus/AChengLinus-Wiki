@@ -3,8 +3,8 @@ title: "clay：高性能2D UI 布局库"
 description: "高性能2D UI 布局库 · nicbarker/clay · ⭐ 19k"
 pubDate: "2025-03-09"
 heroImage: "/images/notes/nicbarker-clay/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "设计"]
+badge: "知识库"
+tags: ["知识库", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [64期](https://www.bilibili.com/video/BV1yZRWYXEvh)（UP主：IT咖啡馆 · 2025-03-09）

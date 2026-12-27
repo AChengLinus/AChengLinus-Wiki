@@ -3,8 +3,8 @@ title: "Flux2：最新AI绘图模型"
 description: "最新AI绘图模型 · black-forest-labs/flux2 · ⭐ 3.0k"
 pubDate: "2025-12-06"
 heroImage: "/images/notes/black-forest-labs-flux2/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "设计", "AI"]
+badge: "知识库"
+tags: ["知识库", "设计", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [96期](https://www.bilibili.com/video/BV17K2sBEEUR)（UP主：IT咖啡馆 · 2025-12-06）

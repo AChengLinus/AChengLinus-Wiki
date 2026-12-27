@@ -3,8 +3,8 @@ title: "Career-Ops：AI驱动的求职系统"
 description: "AI驱动的求职系统 · santifer/career-ops · ⭐ 91k"
 pubDate: "2026-06-13"
 heroImage: "/images/notes/santifer-career-ops/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [118期](https://www.bilibili.com/video/BV1w9J56wEu5)（UP主：IT咖啡馆 · 2026-06-13）

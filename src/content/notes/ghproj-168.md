@@ -3,8 +3,8 @@ title: "Maigret：用户名情报搜索工具"
 description: "用户名情报搜索工具 · soxoj/maigret · ⭐ 42k"
 pubDate: "2026-06-27"
 heroImage: "/images/notes/soxoj-maigret/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "AI", "安全"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "AI", "安全"]
 ---
 
 > 📺 出自 GitHub 一周热点 [120期](https://www.bilibili.com/video/BV1eH7n68EUm)（UP主：IT咖啡馆 · 2026-06-27）

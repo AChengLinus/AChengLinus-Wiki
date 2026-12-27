@@ -3,8 +3,8 @@ title: "awesome-mcp-servers：MCP server合集"
 description: "MCP server合集 · punkpeye/awesome-mcp-servers · ⭐ 100k"
 pubDate: "2025-03-15"
 heroImage: "/images/notes/punkpeye-awesome-mcp-servers/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [65期](https://www.bilibili.com/video/BV16PQmYTEV6)（UP主：IT咖啡馆 · 2025-03-15）

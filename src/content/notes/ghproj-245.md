@@ -3,8 +3,8 @@ title: "Strata：消费级显卡运行deepseek"
 description: "消费级显卡运行deepseek · Niko1221/Strata · ⭐ 70k"
 pubDate: "2026-10-31"
 heroImage: "/images/notes/niko1221-strata/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "系统工具", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "系统工具", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [136期](https://www.bilibili.com/video/BV13Txz6wE3o)（UP主：IT咖啡馆 · 2026-10-31）

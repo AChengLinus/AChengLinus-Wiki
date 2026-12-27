@@ -3,8 +3,8 @@ title: "Astryx：Agent 友好的设计系统"
 description: "Agent 友好的设计系统 · meta/astryx · ⭐ 38k"
 pubDate: "2026-11-14"
 heroImage: "/images/notes/meta-astryx/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [138期](https://www.bilibili.com/video/BV185sG6UEpn)（UP主：IT咖啡馆 · 2026-11-14）

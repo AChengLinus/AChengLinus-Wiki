@@ -3,8 +3,8 @@ title: "VoiceStudio：本地AI语音工作台"
 description: "本地AI语音工作台 · debpalash/VoiceStudio · ⭐ 136k"
 pubDate: "2026-09-06"
 heroImage: "/images/notes/debpalash-voicestudio/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "音视频", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "音视频", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [130期](https://www.bilibili.com/video/BV1m4bn6jErE)（UP主：IT咖啡馆 · 2026-09-06）

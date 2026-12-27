@@ -3,8 +3,8 @@ title: "Open Code Review：阿里开源的 AI 代码审查工具"
 description: "阿里开源的 AI 代码审查工具 · alibaba/open-code-review · ⭐ 62k"
 pubDate: "2026-08-01"
 heroImage: "/images/notes/alibaba-open-code-review/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "数据", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "数据", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [125期](https://www.bilibili.com/video/BV1tZG36jEHe)（UP主：IT咖啡馆 · 2026-08-01）

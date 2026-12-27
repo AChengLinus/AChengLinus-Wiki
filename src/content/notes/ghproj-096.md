@@ -3,8 +3,8 @@ title: "shannon：AI 渗透测试工具"
 description: "AI 渗透测试工具 · KeygraphHQ/shannon · ⭐ 55k"
 pubDate: "2026-02-15"
 heroImage: "/images/notes/keygraphhq-shannon/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "安全", "AI", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "安全", "AI", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [104期](https://www.bilibili.com/video/BV1e7ZJBREu8)（UP主：IT咖啡馆 · 2026-02-15）

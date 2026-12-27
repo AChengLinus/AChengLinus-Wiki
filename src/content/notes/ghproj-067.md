@@ -3,8 +3,8 @@ title: "skills：Claude skill"
 description: "Claude skill · anthropics/skills · ⭐ 213k"
 pubDate: "2026-01-02"
 heroImage: "/images/notes/anthropics-skills/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [99期](https://www.bilibili.com/video/BV1mJiFBKE48)（UP主：IT咖啡馆 · 2026-01-02）

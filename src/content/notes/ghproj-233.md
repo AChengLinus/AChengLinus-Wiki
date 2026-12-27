@@ -3,8 +3,8 @@ title: "OpenStock：开源免费的股票看板"
 description: "开源免费的股票看板 · Open-Dev-Society/OpenStock · ⭐ 23k"
 pubDate: "2026-10-05"
 heroImage: "/images/notes/open-dev-society-openstock/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [133期](https://www.bilibili.com/video/BV1GbH469Erp)（UP主：IT咖啡馆 · 2026-10-05）

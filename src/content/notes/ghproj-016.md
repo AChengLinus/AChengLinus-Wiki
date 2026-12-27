@@ -3,8 +3,8 @@ title: "open-infra-index：DeepSeek 开源周"
 description: "DeepSeek 开源周 · deepseek-ai/open-infra-index · ⭐ 8.2k"
 pubDate: "2025-03-02"
 heroImage: "/images/notes/deepseek-ai-open-infra-index/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "游戏3D"]
+badge: "知识库"
+tags: ["知识库", "AI", "游戏3D"]
 ---
 
 > 📺 出自 GitHub 一周热点 [63期](https://www.bilibili.com/video/BV13Y9FYfEN6)（UP主：IT咖啡馆 · 2025-03-02）

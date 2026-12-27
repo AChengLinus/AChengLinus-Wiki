@@ -3,8 +3,8 @@ title: "Impeccable：提升 AI 前端设计的skill"
 description: "提升 AI 前端设计的skill · pbakaus/impeccable · ⭐ 131k"
 pubDate: "2026-10-11"
 heroImage: "/images/notes/pbakaus-impeccable/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [134期](https://www.bilibili.com/video/BV1Mbp76oESC)（UP主：IT咖啡馆 · 2026-10-11）

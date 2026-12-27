@@ -3,8 +3,8 @@ title: "Anatomy：生成交互式技术图解的 Skill"
 description: "生成交互式技术图解的 Skill · wheresryan22/anatomy · ⭐ 33k"
 pubDate: "2026-10-17"
 heroImage: "/images/notes/wheresryan22-anatomy/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计", "游戏3D"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计", "游戏3D"]
 ---
 
 > 📺 出自 GitHub 一周热点 [135期](https://www.bilibili.com/video/BV1EVJY6GEA6)（UP主：IT咖啡馆 · 2026-10-17）

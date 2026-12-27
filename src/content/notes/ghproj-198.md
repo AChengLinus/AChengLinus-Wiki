@@ -3,8 +3,8 @@ title: "AirLLM：低显存运行大模型的推理工具"
 description: "低显存运行大模型的推理工具 · lyogavin/airllm · ⭐ 45k"
 pubDate: "2026-08-08"
 heroImage: "/images/notes/lyogavin-airllm/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [126期](https://www.bilibili.com/video/BV1nfuT6EELu)（UP主：IT咖啡馆 · 2026-08-08）

@@ -3,8 +3,8 @@ title: "Tolaria：Markdown 知识库桌面应用"
 description: "Markdown 知识库桌面应用 · refactoringhq/tolaria · ⭐ 21k"
 pubDate: "2026-06-13"
 heroImage: "/images/notes/refactoringhq-tolaria/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "效率工具", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "效率工具", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [118期](https://www.bilibili.com/video/BV1w9J56wEu5)（UP主：IT咖啡馆 · 2026-06-13）

@@ -3,8 +3,8 @@ title: "AX：Google 开源的 Agent 工作负载编排器"
 description: "Google 开源的 Agent 工作负载编排器 · google/ax · ⭐ 15k"
 pubDate: "2026-09-26"
 heroImage: "/images/notes/google-ax/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI"]
+badge: "知识库"
+tags: ["知识库", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [132期](https://www.bilibili.com/video/BV15Mh96xEZH)（UP主：IT咖啡馆 · 2026-09-26）

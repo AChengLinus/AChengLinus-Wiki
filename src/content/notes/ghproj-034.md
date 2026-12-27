@@ -3,8 +3,8 @@ title: "code-server：浏览器中运行VSCode"
 description: "浏览器中运行VSCode · coder/code-server · ⭐ 80k"
 pubDate: "2025-04-26"
 heroImage: "/images/notes/coder-code-server/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "网络", "编程工具", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "网络", "编程工具", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [70期](https://www.bilibili.com/video/BV1wZLjzkE29)（UP主：IT咖啡馆 · 2025-04-26）

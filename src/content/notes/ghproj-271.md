@@ -3,8 +3,8 @@ title: "CrossDesk：跨平台远程桌面工具"
 description: "跨平台远程桌面工具 · kunkundi/crossdesk · ⭐ 15k"
 pubDate: "2026-12-12"
 heroImage: "/images/notes/kunkundi-crossdesk/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "AI", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "AI", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [141期](https://www.bilibili.com/video/BV18GyPzdEiH)（UP主：IT咖啡馆 · 2026-12-12）

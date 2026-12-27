@@ -3,8 +3,8 @@ title: "wan2.1：超过Sora的万象2.1"
 description: "超过Sora的万象2.1 · Wan-Video/Wan2.1 · ⭐ 18k"
 pubDate: "2025-03-02"
 heroImage: "/images/notes/wan-video-wan2.1/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "音视频"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "音视频"]
 ---
 
 > 📺 出自 GitHub 一周热点 [63期](https://www.bilibili.com/video/BV13Y9FYfEN6)（UP主：IT咖啡馆 · 2025-03-02）

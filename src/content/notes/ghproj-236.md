@@ -3,8 +3,8 @@ title: "AnyPS5：将 PS5 游戏移植到电脑工具"
 description: "将 PS5 游戏移植到电脑工具 · boykopovar/AnyPS5 · ⭐ 64k"
 pubDate: "2026-10-11"
 heroImage: "/images/notes/boykopovar-anyps5/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "游戏3D", "系统工具", "设计"]
+badge: "知识库"
+tags: ["知识库", "游戏3D", "系统工具", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [134期](https://www.bilibili.com/video/BV1Mbp76oESC)（UP主：IT咖啡馆 · 2026-10-11）

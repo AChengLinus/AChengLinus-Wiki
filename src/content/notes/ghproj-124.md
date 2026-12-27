@@ -3,8 +3,8 @@ title: "oh-my-codex (OMX)：给 Codex 加上超能力的增强层"
 description: "给 Codex 加上超能力的增强层 · Yeachan-Heo/oh-my-codex · ⭐ 34k"
 pubDate: "2026-04-12"
 heroImage: "/images/notes/yeachan-heo-oh-my-codex/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "AI"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [110期](https://www.bilibili.com/video/BV1YsDyBrEqm)（UP主：IT咖啡馆 · 2026-04-12）

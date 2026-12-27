@@ -3,8 +3,8 @@ title: "Claude SEO：网站 SEO 的skill"
 description: "网站 SEO 的skill · AgriciDaniel/claude-seo · ⭐ 37k"
 pubDate: "2026-11-07"
 heroImage: "/images/notes/agricidaniel-claude-seo/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [137期](https://www.bilibili.com/video/BV1Kw456pEwm)（UP主：IT咖啡馆 · 2026-11-07）

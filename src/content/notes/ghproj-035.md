@@ -3,8 +3,8 @@ title: "yt-dlp：命令行的视频下载器"
 description: "命令行的视频下载器 · yt-dlp/yt-dlp · ⭐ 219k"
 pubDate: "2025-04-26"
 heroImage: "/images/notes/yt-dlp-yt-dlp/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "音视频", "编程工具", "网络"]
+badge: "知识库"
+tags: ["知识库", "音视频", "编程工具", "网络"]
 ---
 
 > 📺 出自 GitHub 一周热点 [70期](https://www.bilibili.com/video/BV1wZLjzkE29)（UP主：IT咖啡馆 · 2025-04-26）

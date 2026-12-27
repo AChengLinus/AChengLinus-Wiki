@@ -3,8 +3,8 @@ title: "A2UI：agent生成UI"
 description: "agent生成UI · a2ui-project/a2ui · ⭐ 21k"
 pubDate: "2026-01-02"
 heroImage: "/images/notes/a2ui-project-a2ui/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "设计", "AI"]
+badge: "知识库"
+tags: ["知识库", "设计", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [99期](https://www.bilibili.com/video/BV1mJiFBKE48)（UP主：IT咖啡馆 · 2026-01-02）

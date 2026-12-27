@@ -3,8 +3,8 @@ title: "Scrapling：现代化爬虫框架"
 description: "现代化爬虫框架 · D4Vinci/Scrapling · ⭐ 111k"
 pubDate: "2026-11-14"
 heroImage: "/images/notes/d4vinci-scrapling/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具", "AI", "网络"]
+badge: "知识库"
+tags: ["知识库", "编程工具", "AI", "网络"]
 ---
 
 > 📺 出自 GitHub 一周热点 [138期](https://www.bilibili.com/video/BV185sG6UEpn)（UP主：IT咖啡馆 · 2026-11-14）

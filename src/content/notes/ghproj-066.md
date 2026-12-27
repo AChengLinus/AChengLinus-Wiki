@@ -3,8 +3,8 @@ title: "vibe-kanban：AI 编码代理的编排平台"
 description: "AI 编码代理的编排平台 · BloopAI/vibe-kanban · ⭐ 29k"
 pubDate: "2026-01-02"
 heroImage: "/images/notes/bloopai-vibe-kanban/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "效率工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [99期](https://www.bilibili.com/video/BV1mJiFBKE48)（UP主：IT咖啡馆 · 2026-01-02）

@@ -3,8 +3,8 @@ title: "scientific-agent-skills：面向科学研究的 Agent Skills 技能库"
 description: "面向科学研究的 Agent Skills 技能库 · K-Dense-AI/scientific-agent-skills · ⭐ 62k"
 pubDate: "2026-09-06"
 heroImage: "/images/notes/k-dense-ai-scientific-agent-skills/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "编程工具", "数据"]
+badge: "知识库"
+tags: ["知识库", "AI", "编程工具", "数据"]
 ---
 
 > 📺 出自 GitHub 一周热点 [130期](https://www.bilibili.com/video/BV1m4bn6jErE)（UP主：IT咖啡馆 · 2026-09-06）

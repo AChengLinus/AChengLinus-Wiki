@@ -3,8 +3,8 @@ title: "docmost：Notion 替代品"
 description: "Notion 替代品 · docmost/docmost · ⭐ 23k"
 pubDate: "2025-03-02"
 heroImage: "/images/notes/docmost-docmost/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "效率工具", "AI", "设计"]
+badge: "知识库"
+tags: ["知识库", "效率工具", "AI", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [63期](https://www.bilibili.com/video/BV13Y9FYfEN6)（UP主：IT咖啡馆 · 2025-03-02）

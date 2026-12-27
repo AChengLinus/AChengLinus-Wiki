@@ -3,8 +3,8 @@ title: "LingBot-Map：流式3D重建基础模型"
 description: "流式3D重建基础模型 · Robbyant/lingbot-map · ⭐ 20k"
 pubDate: "2026-05-23"
 heroImage: "/images/notes/robbyant-lingbot-map/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "游戏3D", "AI"]
+badge: "知识库"
+tags: ["知识库", "游戏3D", "AI"]
 ---
 
 > 📺 出自 GitHub 一周热点 [115期](https://www.bilibili.com/video/BV17pGq6KECD)（UP主：IT咖啡馆 · 2026-05-23）

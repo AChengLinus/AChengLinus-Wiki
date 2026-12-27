@@ -3,8 +3,8 @@ title: "See-through：动漫角色图拆成可编辑分层素材"
 description: "动漫角色图拆成可编辑分层素材 · shitagaki-lab/see-through · ⭐ 6.5k"
 pubDate: "2026-11-07"
 heroImage: "/images/notes/shitagaki-lab-see-through/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "设计"]
+badge: "知识库"
+tags: ["知识库", "设计"]
 ---
 
 > 📺 出自 GitHub 一周热点 [137期](https://www.bilibili.com/video/BV1Kw456pEwm)（UP主：IT咖啡馆 · 2026-11-07）

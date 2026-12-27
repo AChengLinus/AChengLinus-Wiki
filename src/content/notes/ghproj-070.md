@@ -3,8 +3,8 @@ title: "fresh：终端文本编辑器"
 description: "终端文本编辑器 · sinelaw/fresh · ⭐ 9.9k"
 pubDate: "2026-01-02"
 heroImage: "/images/notes/sinelaw-fresh/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "编程工具"]
+badge: "知识库"
+tags: ["知识库", "编程工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [99期](https://www.bilibili.com/video/BV1mJiFBKE48)（UP主：IT咖啡馆 · 2026-01-02）

@@ -3,8 +3,8 @@ title: "container：苹果官方容器工具"
 description: "苹果官方容器工具 · apple/container · ⭐ 53k"
 pubDate: "2026-06-20"
 heroImage: "/images/notes/apple-container/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "设计", "系统工具"]
+badge: "知识库"
+tags: ["知识库", "AI", "设计", "系统工具"]
 ---
 
 > 📺 出自 GitHub 一周热点 [119期](https://www.bilibili.com/video/BV1zJjE6FEDb)（UP主：IT咖啡馆 · 2026-06-20）

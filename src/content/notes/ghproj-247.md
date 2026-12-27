@@ -3,8 +3,8 @@ title: "RP1：开源人形机器人平台"
 description: "开源人形机器人平台 · Roboparty/RP1 · ⭐ 1.4k"
 pubDate: "2026-10-31"
 heroImage: "/images/notes/roboparty-rp1/cover.webp"
-badge: "GitHub周报"
-tags: ["GitHub周报", "AI", "机器人"]
+badge: "知识库"
+tags: ["知识库", "AI", "机器人"]
 ---
 
 > 📺 出自 GitHub 一周热点 [136期](https://www.bilibili.com/video/BV13Txz6wE3o)（UP主：IT咖啡馆 · 2026-10-31）
