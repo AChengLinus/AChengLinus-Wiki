@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI", "系统工具"]
 >
 > 💡 跨平台远程桌面工具
 
-![CrossDesk 仓库卡片](/images/notes/kunkundi-crossdesk/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)

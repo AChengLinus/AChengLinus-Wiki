@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 个人 AI 交易 Agent
 
-![Vibe-Trading 仓库卡片](/images/notes/hkuds-vibe-trading/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)

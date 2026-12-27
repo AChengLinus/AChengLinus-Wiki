@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "编程工具"]
 >
 > 💡 开源 Claude Design 替代
 
-![Open Design 仓库卡片](/images/notes/nexu-io-open-design/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[nexu-io/open-design](https://github.com/nexu-io/open-design)

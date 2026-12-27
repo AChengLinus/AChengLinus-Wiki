@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D"]
 >
 > 💡 红警系列游戏
 
-![CnC_Red_Alert 仓库卡片](/images/notes/electronicarts-cnc_red_alert/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[electronicarts/CnC_Red_Alert](https://github.com/electronicarts/CnC_Red_Alert)

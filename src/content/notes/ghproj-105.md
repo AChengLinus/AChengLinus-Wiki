@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全", "编程工具"]
 >
 > 💡 WiFi 感知人体活动
 
-![RuView 仓库卡片](/images/notes/ruvnet-ruview/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[ruvnet/RuView](https://github.com/ruvnet/RuView)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
 >
 > 💡 claude code插件
 
-![claude-hud 仓库卡片](/images/notes/jarrodwatts-claude-hud/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud)

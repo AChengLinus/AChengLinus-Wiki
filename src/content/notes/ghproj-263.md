@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据", "设计"]
 >
 > 💡 为数据构建语义化推理层
 
-![Auto Ontology 仓库卡片](/images/notes/nvidia-auto-ontology/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)

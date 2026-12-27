@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "系统工具"]
 >
 > 💡 AI驱动的求职系统
 
-![Career-Ops 仓库卡片](/images/notes/santifer-career-ops/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[santifer/career-ops](https://github.com/santifer/career-ops)

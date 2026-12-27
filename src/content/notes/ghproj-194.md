@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 《深入理解 AI Agent：设计原理与工程实践》
 
-![ai-agent-book 仓库卡片](/images/notes/bojieli-ai-agent-book/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book)

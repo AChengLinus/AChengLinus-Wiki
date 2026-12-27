@@ -11,8 +11,6 @@ tags: ["GitHub周报", "安全", "编程工具", "AI"]
 >
 > 💡 Cloudflare 的代码安全审计 Skill
 
-![security-audit-skill 仓库卡片](/images/notes/cloudflare-security-audit-skill/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)

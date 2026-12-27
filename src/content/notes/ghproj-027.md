@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "音视频", "编程工具"]
 >
 > 💡 开源视频生成模型
 
-![open-sora 仓库卡片](/images/notes/hpcaitech-open-sora/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora)

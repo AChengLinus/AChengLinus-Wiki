@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计"]
 >
 > 💡 动漫角色图拆成可编辑分层素材
 
-![See-through 仓库卡片](/images/notes/shitagaki-lab-see-through/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[shitagaki-lab/see-through](https://github.com/shitagaki-lab/see-through)

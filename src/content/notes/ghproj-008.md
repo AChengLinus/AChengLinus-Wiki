@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据"]
 >
 > 💡 AI数据可视化工具
 
-![data-formulator 仓库卡片](/images/notes/microsoft-data-formulator/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[microsoft/data-formulator](https://github.com/microsoft/data-formulator)

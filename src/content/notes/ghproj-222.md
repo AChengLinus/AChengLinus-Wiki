@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "机器人"]
 >
 > 💡 消费级和异构硬件上运行前沿 MoE 模型
 
-![colibri 仓库卡片](/images/notes/justvugg-colibri/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[JustVugg/colibri](https://github.com/JustVugg/colibri)

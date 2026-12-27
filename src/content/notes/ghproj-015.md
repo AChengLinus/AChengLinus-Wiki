@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "游戏3D"]
 >
 > 💡 V社的游戏SDK
 
-![source-sdk-2013 仓库卡片](/images/notes/valvesoftware-source-sdk-2013/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[ValveSoftware/source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013)

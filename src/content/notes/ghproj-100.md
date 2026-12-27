@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "音视频", "设计"]
 >
 > 💡 本地语音克隆工具
 
-![voicebox 仓库卡片](/images/notes/jamiepine-voicebox/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[jamiepine/voicebox](https://github.com/jamiepine/voicebox)

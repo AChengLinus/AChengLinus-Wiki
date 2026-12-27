@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 OpenClaw技能宝库
 
-![awesome-openclaw-skills 仓库卡片](/images/notes/voltagent-awesome-openclaw-skills/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)

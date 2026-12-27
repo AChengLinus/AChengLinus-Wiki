@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 开源cowork
 
-![Eigent 仓库卡片](/images/notes/eigent-ai-eigent/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[eigent-ai/eigent](https://github.com/eigent-ai/eigent)

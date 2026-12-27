@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "效率工具", "系统工具"]
 >
 > 💡 腾讯云开源的团队级 Agent 记忆系统
 
-![TencentDB-Agent-Memory 仓库卡片](/images/notes/tencentcloud-tencentdb-agent-memory/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)

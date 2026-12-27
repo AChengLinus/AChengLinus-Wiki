@@ -11,8 +11,6 @@ tags: ["GitHub周报", "数据", "AI", "设计"]
 >
 > 💡 1324 个健身动作数据集
 
-![exercises-dataset 仓库卡片](/images/notes/hasaneyldrm-exercises-dataset/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)

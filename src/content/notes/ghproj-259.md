@@ -11,8 +11,6 @@ tags: ["GitHub周报"]
 >
 > 💡 可以自己部署的个人财务账本
 
-![Sure 仓库卡片](/images/notes/we-promise-sure/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[we-promise/sure](https://github.com/we-promise/sure)

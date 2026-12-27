@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "效率工具"]
 >
 > 💡 开源免费的股票看板
 
-![OpenStock 仓库卡片](/images/notes/open-dev-society-openstock/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock)

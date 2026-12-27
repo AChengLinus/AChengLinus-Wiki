@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据"]
 >
 > 💡 新型 RAG
 
-![PageIndex 仓库卡片](/images/notes/vectifyai-pageindex/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)

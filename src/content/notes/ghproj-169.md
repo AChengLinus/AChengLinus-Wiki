@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 给 Agent 一键装上互联网能力
 
-![Agent-Reach 仓库卡片](/images/notes/panniantong-agent-reach/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)

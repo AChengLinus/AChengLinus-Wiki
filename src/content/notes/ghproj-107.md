@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具", "编程工具"]
 >
 > 💡 代码仓库生成 知识图谱
 
-![GitNexus 仓库卡片](/images/notes/abhigyanpatwari-gitnexus/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus)

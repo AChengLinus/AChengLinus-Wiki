@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 Karpathy 亲授的 Claude Code 使用秘籍
 
-![andrej-karpathy-skills 仓库卡片](/images/notes/forrestchang-andrej-karpathy-skills/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "编程工具"]
 >
 > 💡 提升 AI 前端设计的skill
 
-![Impeccable 仓库卡片](/images/notes/pbakaus-impeccable/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[pbakaus/impeccable](https://github.com/pbakaus/impeccable)

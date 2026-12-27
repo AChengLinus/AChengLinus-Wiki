@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "网络"]
 >
 > 💡 让 AI Agent 少说废话的 skill/plugin
 
-![caveman 仓库卡片](/images/notes/juliusbrussee-caveman/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)

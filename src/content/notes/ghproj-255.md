@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 跨设备多 Agent 编程工作台
 
-![T3 Code 仓库卡片](/images/notes/pingdotgg-t3code/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[pingdotgg/t3code](https://github.com/pingdotgg/t3code)

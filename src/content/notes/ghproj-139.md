@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全", "系统工具"]
 >
 > 💡 一站式黑客工具箱
 
-![Hackingtool 仓库卡片](/images/notes/z4nzu-hackingtool/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool)

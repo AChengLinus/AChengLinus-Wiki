@@ -11,8 +11,6 @@ tags: ["GitHub周报", "安全", "AI", "编程工具"]
 >
 > 💡 AI 渗透测试工具
 
-![shannon 仓库卡片](/images/notes/keygraphhq-shannon/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计"]
 >
 > 💡 GPT-Image-2 提示词案例、模板和 Agent Skill
 
-![awesome-gpt-image-2 仓库卡片](/images/notes/freestylefly-awesome-gpt-image-2/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)

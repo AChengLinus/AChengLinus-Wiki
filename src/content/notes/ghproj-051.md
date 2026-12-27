@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具"]
 >
 > 💡 开源版的MAC Launchpad
 
-![LaunchNext 仓库卡片](/images/notes/roversx-launchnext/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[RoversX/LaunchNext](https://github.com/RoversX/LaunchNext)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "数据", "系统工具"]
 >
 > 💡 去中心化离线聊天应用
 
-![bitchat 仓库卡片](/images/notes/permissionlesstech-bitchat/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat)

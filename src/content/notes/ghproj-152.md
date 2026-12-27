@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "AI"]
 >
 > 💡 流式3D重建基础模型
 
-![LingBot-Map 仓库卡片](/images/notes/robbyant-lingbot-map/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map)

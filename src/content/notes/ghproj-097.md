@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全"]
 >
 > 💡 安全Python 解释器
 
-![monty 仓库卡片](/images/notes/pydantic-monty/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[pydantic/monty](https://github.com/pydantic/monty)

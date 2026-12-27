@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具", "效率工具", "编程工具"]
 >
 > 💡 原生 macOS 启动器
 
-![Tinycast 仓库卡片](/images/notes/abue-ammar-tinycast/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[abue-ammar/tinycast](https://github.com/abue-ammar/tinycast)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具", "设计"]
 >
 > 💡 OpenAI Skydive 的开源替代品
 
-![Freefall 仓库卡片](/images/notes/walidboulanouar-freefall/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)

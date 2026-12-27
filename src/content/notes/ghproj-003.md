@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 Qwen2.5的视觉模型
 
-![Qwen2.5-VL 仓库卡片](/images/notes/qwenlm-qwen2.5-vl/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[QwenLM/Qwen2.5-VL](https://github.com/QwenLM/Qwen2.5-VL)

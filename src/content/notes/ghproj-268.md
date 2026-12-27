@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 多 Agent 论文写作框架
 
-![PaperOrchestra 仓库卡片](/images/notes/google-research-paper-orchestra/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[google-research/paper-orchestra](https://github.com/google-research/paper-orchestra)

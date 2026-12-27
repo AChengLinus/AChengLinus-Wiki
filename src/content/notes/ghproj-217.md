@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "AI", "数据"]
 >
 > 💡 基于公开数据的 3D 地球观测台
 
-![gods-eye-view 仓库卡片](/images/notes/bilawalsidhu-gods-eye-view/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)

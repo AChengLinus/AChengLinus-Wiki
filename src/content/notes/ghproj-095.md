@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 AI 编码助手配置管理器
 
-![cc-switch 仓库卡片](/images/notes/farion1231-cc-switch/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[farion1231/cc-switch](https://github.com/farion1231/cc-switch)

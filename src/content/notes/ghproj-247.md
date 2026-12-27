@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "机器人"]
 >
 > 💡 开源人形机器人平台
 
-![RP1 仓库卡片](/images/notes/roboparty-rp1/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Roboparty/RP1](https://github.com/Roboparty/RP1)

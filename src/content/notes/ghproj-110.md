@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "游戏3D", "网络"]
 >
 > 💡 AI代理事务所
 
-![agency-agents 仓库卡片](/images/notes/msitarzewski-agency-agents/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "网络"]
 >
 > 💡 免费 AI 网关与多模型路由代理
 
-![OmniRoute 仓库卡片](/images/notes/diegosouzapw-omniroute/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)

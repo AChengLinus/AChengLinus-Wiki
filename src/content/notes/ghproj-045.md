@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "设计"]
 >
 > 💡 Web 原生 3D 引擎
 
-![PlayCanvas Engine 仓库卡片](/images/notes/playcanvas-engine/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[playcanvas/engine](https://github.com/playcanvas/engine)

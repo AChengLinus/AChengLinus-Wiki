@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据", "系统工具"]
 >
 > 💡 多平台热点聚合与 AI 分析
 
-![TrendRadar 仓库卡片](/images/notes/sansan0-trendradar/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[sansan0/TrendRadar](https://github.com/sansan0/TrendRadar)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 Anthropic 推出的新编程语言
 
-![Rattle 仓库卡片](/images/notes/anthropics-rattle/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[anthropics/rattle](https://github.com/anthropics/rattle)

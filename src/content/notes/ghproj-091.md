@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据"]
 >
 > 💡 聊天记录分析工具
 
-![ChatLab 仓库卡片](/images/notes/chatlab-chatlab/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[ChatLab/ChatLab](https://github.com/ChatLab/ChatLab)

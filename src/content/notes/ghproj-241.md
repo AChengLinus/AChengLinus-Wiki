@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "游戏3D"]
 >
 > 💡 生成交互式技术图解的 Skill
 
-![Anatomy 仓库卡片](/images/notes/wheresryan22-anatomy/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)

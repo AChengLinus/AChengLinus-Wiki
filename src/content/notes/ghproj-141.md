@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI"]
 >
 > 💡 Codex 技能生态精选
 
-![awesome-codex-skills 仓库卡片](/images/notes/composiohq-awesome-codex-skills/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[ComposioHQ/awesome-codex-skills](https://github.com/ComposioHQ/awesome-codex-skills)

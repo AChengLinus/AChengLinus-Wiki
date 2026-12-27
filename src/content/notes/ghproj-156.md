@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 离谱的英语学习指南
 
-![English-level-up-tips 仓库卡片](/images/notes/byoungd-english-level-up-tips/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[byoungd/English-level-up-tips](https://github.com/byoungd/English-level-up-tips)

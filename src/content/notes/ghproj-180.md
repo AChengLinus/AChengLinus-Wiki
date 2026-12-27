@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 给 AI Agent 用的 Office 文档命令行工具
 
-![OfficeCLI 仓库卡片](/images/notes/iofficeai-officecli/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)

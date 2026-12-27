@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具", "系统工具", "AI"]
 >
 > 💡 笔记和知识库系统
 
-![NoteDiscovery 仓库卡片](/images/notes/gamosoft-notediscovery/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery)

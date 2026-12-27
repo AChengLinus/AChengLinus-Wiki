@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 Claude skill
 
-![skills 仓库卡片](/images/notes/anthropics-skills/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[anthropics/skills](https://github.com/anthropics/skills)

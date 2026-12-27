@@ -11,8 +11,6 @@ tags: ["GitHub周报", "音视频"]
 >
 > 💡 Github一周热点
 
-![Githubweekly 仓库卡片](/images/notes/itcoffee66-githubweekly/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[itcoffee66/githubweekly](https://github.com/itcoffee66/githubweekly)

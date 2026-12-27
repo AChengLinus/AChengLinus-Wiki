@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 智谱新一代旗舰模型
 
-![GLM-5 仓库卡片](/images/notes/zai-org-glm-5/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[zai-org/GLM-5](https://github.com/zai-org/GLM-5)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 手机上的AI模型体验馆
 
-![Google AI Edge Gallery 仓库卡片](/images/notes/google-ai-edge-gallery/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 微软的极简 harness
 
-![FreeHand 仓库卡片](/images/notes/microsoft-freehand/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[microsoft/FreeHand](https://github.com/microsoft/FreeHand)

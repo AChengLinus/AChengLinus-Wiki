@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 会自己进化的AI智能体
 
-![Hermes Agent 仓库卡片](/images/notes/nousresearch-hermes-agent/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)

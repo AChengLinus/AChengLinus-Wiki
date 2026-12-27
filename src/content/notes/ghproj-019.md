@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具", "AI", "设计"]
 >
 > 💡 Notion 替代品
 
-![docmost 仓库卡片](/images/notes/docmost-docmost/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[docmost/docmost](https://github.com/docmost/docmost)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具", "设计"]
 >
 > 💡 AI 记忆系统
 
-![Memori 仓库卡片](/images/notes/memorilabs-memori/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[MemoriLabs/Memori](https://github.com/MemoriLabs/Memori)

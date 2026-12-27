@@ -11,8 +11,6 @@ tags: ["GitHub周报", "音视频", "AI", "编程工具"]
 >
 > 💡 AI 全自动短视频
 
-![Pixelle-Video 仓库卡片](/images/notes/aidc-ai-pixelle-video/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[AIDC-AI/Pixelle-Video](https://github.com/AIDC-AI/Pixelle-Video)

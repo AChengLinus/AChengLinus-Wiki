@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "游戏3D"]
 >
 > 💡 DeepSeek 开源周
 
-![open-infra-index 仓库卡片](/images/notes/deepseek-ai-open-infra-index/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[deepseek-ai/open-infra-index](https://github.com/deepseek-ai/open-infra-index)

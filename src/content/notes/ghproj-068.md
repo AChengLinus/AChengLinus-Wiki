@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计", "AI"]
 >
 > 💡 agent生成UI
 
-![A2UI 仓库卡片](/images/notes/a2ui-project-a2ui/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)

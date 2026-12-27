@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "网络"]
 >
 > 💡 港大AI个性化私教
 
-![DeepTutor 仓库卡片](/images/notes/hkuds-deeptutor/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)

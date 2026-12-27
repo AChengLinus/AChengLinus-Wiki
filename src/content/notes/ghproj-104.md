@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据", "设计"]
 >
 > 💡 阿里的openclaw替代
 
-![CoPaw 仓库卡片](/images/notes/agentscope-ai-qwenpaw/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)

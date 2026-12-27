@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "音视频", "设计"]
 >
 > 💡 新一代 TTS 模型
 
-![VoxCPM2 仓库卡片](/images/notes/openbmb-voxcpm/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)

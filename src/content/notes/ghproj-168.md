@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI", "安全"]
 >
 > 💡 用户名情报搜索工具
 
-![Maigret 仓库卡片](/images/notes/soxoj-maigret/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[soxoj/maigret](https://github.com/soxoj/maigret)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具", "编程工具"]
 >
 > 💡 实时全球情报监控
 
-![worldmonitor 仓库卡片](/images/notes/koala73-worldmonitor/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[koala73/worldmonitor](https://github.com/koala73/worldmonitor)

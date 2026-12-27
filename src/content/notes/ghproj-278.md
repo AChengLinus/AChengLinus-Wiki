@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "AI"]
 >
 > 💡 谷歌开源的 3D 数字人模型
 
-![GNM 仓库卡片](/images/notes/google-gnm/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[google/GNM](https://github.com/google/GNM)

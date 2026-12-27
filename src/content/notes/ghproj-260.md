@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计"]
 >
 > 💡 Agent 与前端界面的通信协议
 
-![AG-UI 仓库卡片](/images/notes/ag-ui-protocol-ag-ui/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)

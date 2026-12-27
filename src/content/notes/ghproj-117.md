@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "网络", "设计"]
 >
 > 💡 阿里出品的网页智能体
 
-![Page Agent 仓库卡片](/images/notes/alibaba-page-agent/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[alibaba/page-agent](https://github.com/alibaba/page-agent)

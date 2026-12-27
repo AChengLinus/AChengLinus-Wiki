@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具", "设计"]
 >
 > 💡 为 Mac 优化的 LLM 推理工具
 
-![omlx 仓库卡片](/images/notes/jundot-omlx/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[jundot/omlx](https://github.com/jundot/omlx)

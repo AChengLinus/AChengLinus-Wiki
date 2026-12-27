@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据", "设计"]
 >
 > 💡 向量数据库
 
-![Milvus 仓库卡片](/images/notes/milvus-io-milvus/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[milvus-io/milvus](https://github.com/milvus-io/milvus)

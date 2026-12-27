@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 从零手搓ClaudeCode
 
-![Learn Claude Code 仓库卡片](/images/notes/shareai-lab-learn-claude-code/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)

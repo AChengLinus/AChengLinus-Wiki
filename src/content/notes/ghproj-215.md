@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 免费模型资源聚合路由
 
-![freellmapi 仓库卡片](/images/notes/tashfeenahmed-freellmapi/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)

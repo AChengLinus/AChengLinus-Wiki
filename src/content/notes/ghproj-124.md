@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI"]
 >
 > 💡 给 Codex 加上超能力的增强层
 
-![oh-my-codex (OMX) 仓库卡片](/images/notes/yeachan-heo-oh-my-codex/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)

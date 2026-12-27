@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "设计"]
 >
 > 💡 纯 TS 的文本测量与排版引擎
 
-![Pretext 仓库卡片](/images/notes/chenglou-pretext/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[chenglou/pretext](https://github.com/chenglou/pretext)

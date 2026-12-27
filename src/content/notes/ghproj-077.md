@@ -11,8 +11,6 @@ tags: ["GitHub周报", "网络", "数据", "系统工具"]
 >
 > 💡 微信公众号文章导出工具
 
-![wechat-article-exporter 仓库卡片](/images/notes/wechat-article-wechat-article-exporter/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[wechat-article/wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter)

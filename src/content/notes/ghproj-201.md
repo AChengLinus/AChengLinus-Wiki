@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 DeepSeek 开源的 Agent Harness
 
-![deepseek-harness 仓库卡片](/images/notes/deepseek-ai-deepseek-harness/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据", "编程工具"]
 >
 > 💡 阿里开源的 AI 代码审查工具
 
-![Open Code Review 仓库卡片](/images/notes/alibaba-open-code-review/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[alibaba/open-code-review](https://github.com/alibaba/open-code-review)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI", "系统工具"]
 >
 > 💡 AI 终端工具
 
-![Warp 仓库卡片](/images/notes/warpdotdev-warp/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[warpdotdev/warp](https://github.com/warpdotdev/warp)

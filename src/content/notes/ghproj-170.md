@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 代码库记忆 MCP
 
-![codebase-memory-mcp 仓库卡片](/images/notes/deusdata-codebase-memory-mcp/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据"]
 >
 > 💡 上下文数据库
 
-![OpenViking 仓库卡片](/images/notes/volcengine-openviking/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[volcengine/OpenViking](https://github.com/volcengine/OpenViking)

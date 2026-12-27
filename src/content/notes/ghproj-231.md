@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "音视频", "AI"]
 >
 > 💡 剪视频的开源 Skill
 
-![video-use 仓库卡片](/images/notes/browser-use-video-use/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[browser-use/video-use](https://github.com/browser-use/video-use)

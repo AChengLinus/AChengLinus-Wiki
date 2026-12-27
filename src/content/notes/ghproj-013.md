@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具", "AI"]
 >
 > 💡 Markdown换行工具
 
-![markitdown 仓库卡片](/images/notes/microsoft-markitdown/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[microsoft/markitdown](https://github.com/microsoft/markitdown)

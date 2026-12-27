@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 大模型推理框架
 
-![ktransformers 仓库卡片](/images/notes/kvcache-ai-ktransformers/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers)

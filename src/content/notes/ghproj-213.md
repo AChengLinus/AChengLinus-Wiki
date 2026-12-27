@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 OpenAI 的开放智能体框架
 
-![codex 仓库卡片](/images/notes/openai-codex/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[openai/codex](https://github.com/openai/codex)

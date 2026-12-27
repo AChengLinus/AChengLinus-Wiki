@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "效率工具"]
 >
 > 💡 文档理解检索框架
 
-![WeKnora 仓库卡片](/images/notes/tencent-weknora/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Tencent/WeKnora](https://github.com/Tencent/WeKnora)

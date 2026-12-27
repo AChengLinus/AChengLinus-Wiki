@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 大模型路由工具
 
-![Switchyard 仓库卡片](/images/notes/nvidia-nemo-switchyard/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard)

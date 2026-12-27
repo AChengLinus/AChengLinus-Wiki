@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 人与 AI Agent 协作工作台
 
-![Buzz 仓库卡片](/images/notes/block-buzz/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[block/buzz](https://github.com/block/buzz)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI", "网络"]
 >
 > 💡 现代化爬虫框架
 
-![Scrapling 仓库卡片](/images/notes/d4vinci-scrapling/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)

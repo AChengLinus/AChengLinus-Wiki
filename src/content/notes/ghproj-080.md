@@ -11,8 +11,6 @@ tags: ["GitHub周报", "数据", "系统工具", "设计"]
 >
 > 💡 数据工程实战课程
 
-![data-engineering-zoomcamp 仓库卡片](/images/notes/datatalksclub-data-engineering-zoomcamp/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[DataTalksClub/data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp)

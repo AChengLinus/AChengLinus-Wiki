@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计", "AI", "编程工具"]
 >
 > 💡 专业设计agent skill
 
-![ui-ux-pro-max-skill 仓库卡片](/images/notes/nextlevelbuilder-ui-ux-pro-max-skill/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "效率工具"]
 >
 > 💡 把技术书变成Skill
 
-![book-to-skill 仓库卡片](/images/notes/virgiliojr94-book-to-skill/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)

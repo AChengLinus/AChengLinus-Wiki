@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 一间 Agent 组成的办公室
 
-![munder-difflin 仓库卡片](/images/notes/chaitanyagiri-munder-difflin/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[chaitanyagiri/munder-difflin](https://github.com/chaitanyagiri/munder-difflin)

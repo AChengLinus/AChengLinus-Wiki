@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "网络"]
 >
 > 💡 AI 助手平台
 
-![cherry-studio 仓库卡片](/images/notes/cherryhq-cherry-studio/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)

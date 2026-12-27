@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具", "数据", "游戏3D"]
 >
 > 💡 中国传统命理学工具
 
-![ziwei-doushu 仓库卡片](/images/notes/renhuai123-ziwei-doushu/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu)

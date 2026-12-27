@@ -11,8 +11,6 @@ tags: ["GitHub周报", "数据", "AI"]
 >
 > 💡 原生1bit模型
 
-![BitNet 仓库卡片](/images/notes/microsoft-bitnet/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[microsoft/BitNet](https://github.com/microsoft/BitNet)

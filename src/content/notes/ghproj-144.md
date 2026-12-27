@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 Anthropic 的金融行业 Agent 集合
 
-![financial-services 仓库卡片](/images/notes/anthropics-financial-services/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[anthropics/financial-services](https://github.com/anthropics/financial-services)

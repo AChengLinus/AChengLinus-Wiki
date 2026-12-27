@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 免费开源的金融终端
 
-![FinceptTerminal 仓库卡片](/images/notes/fincept-corporation-finceptterminal/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 多智能体量化交易
 
-![ai-hedge-fund 仓库卡片](/images/notes/virattt-ai-hedge-fund/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)

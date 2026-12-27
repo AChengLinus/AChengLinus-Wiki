@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
 >
 > 💡 AI 编码代理的编排平台
 
-![vibe-kanban 仓库卡片](/images/notes/bloopai-vibe-kanban/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban)

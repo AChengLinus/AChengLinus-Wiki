@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 编程 Agent 的上下文管理插件
 
-![Context Mode 仓库卡片](/images/notes/mksglu-context-mode/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[mksglu/context-mode](https://github.com/mksglu/context-mode)

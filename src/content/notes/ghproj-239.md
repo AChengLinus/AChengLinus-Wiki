@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全", "效率工具"]
 >
 > 💡 可自部署的健身应用
 
-![openGym 仓库卡片](/images/notes/duartesantos8-opengym/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)

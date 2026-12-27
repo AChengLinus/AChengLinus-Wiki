@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 给网页添加 WebGPU 特效的开源组件库
 
-![Shaders 仓库卡片](/images/notes/shader-effects-inc-shaders/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders)

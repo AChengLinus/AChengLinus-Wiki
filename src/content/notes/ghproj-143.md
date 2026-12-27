@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 DeepSeek V4的编程 Agent
 
-![DeepSeek-TUI 仓库卡片](/images/notes/hmbown-deepseek-tui/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Hmbown/DeepSeek-TUI](https://github.com/Hmbown/DeepSeek-TUI)

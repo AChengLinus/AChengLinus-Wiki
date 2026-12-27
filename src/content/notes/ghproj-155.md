@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "编程工具"]
 >
 > 💡 给 AI "培养审美" 的前端skill
 
-![Taste Skill 仓库卡片](/images/notes/leonxlnx-taste-skill/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)

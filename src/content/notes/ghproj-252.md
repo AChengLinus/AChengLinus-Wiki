@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 DeepSeek Harness 社区插件合集
 
-![Awesome DSH Plugin 仓库卡片](/images/notes/awesome-dsh-plugin-awesome-dsh-plugin/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)

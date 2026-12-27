@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D"]
 >
 > 💡 开源游戏合集
 
-![open-source-games 仓库卡片](/images/notes/bobeff-open-source-games/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[bobeff/open-source-games](https://github.com/bobeff/open-source-games)

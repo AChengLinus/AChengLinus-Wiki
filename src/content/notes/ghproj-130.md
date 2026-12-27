@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 把 AI Agent 变成真正的队友
 
-![Multica 仓库卡片](/images/notes/multica-ai-multica/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[multica-ai/multica](https://github.com/multica-ai/multica)

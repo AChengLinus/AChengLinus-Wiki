@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计", "效率工具"]
 >
 > 💡 简历生成器
 
-![rendercv 仓库卡片](/images/notes/rendercv-rendercv/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[rendercv/rendercv](https://github.com/rendercv/rendercv)

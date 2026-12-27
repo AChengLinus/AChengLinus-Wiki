@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "游戏3D", "设计"]
 >
 > 💡 基于参考图生成 Three.js 3D 模型
 
-![img2threejs 仓库卡片](/images/notes/img2threejs-img2threejs/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)

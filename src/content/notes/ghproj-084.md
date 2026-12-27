@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 个人AI助理
 
-![openclaw 仓库卡片](/images/notes/openclaw-openclaw/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[openclaw/openclaw](https://github.com/openclaw/openclaw)

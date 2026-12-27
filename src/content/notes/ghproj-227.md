@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI", "设计"]
 >
 > 💡 可扩展的开源 Office SDK
 
-![Univer 仓库卡片](/images/notes/dream-num-univer/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[dream-num/univer](https://github.com/dream-num/univer)

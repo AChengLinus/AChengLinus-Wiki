@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 编程智能体的记忆工具
 
-![beads 仓库卡片](/images/notes/gastownhall-beads/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[gastownhall/beads](https://github.com/gastownhall/beads)

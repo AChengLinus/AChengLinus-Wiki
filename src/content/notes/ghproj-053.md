@@ -11,8 +11,6 @@ tags: ["GitHub周报", "网络", "AI", "数据"]
 >
 > 💡 Nginx可视化管理工具
 
-![nginx-proxy-manager 仓库卡片](/images/notes/nginxproxymanager-nginx-proxy-manager/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager)

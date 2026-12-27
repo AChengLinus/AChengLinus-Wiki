@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "网络"]
 >
 > 💡 API调试工具
 
-![hoppscotch 仓库卡片](/images/notes/hoppscotch-hoppscotch/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)

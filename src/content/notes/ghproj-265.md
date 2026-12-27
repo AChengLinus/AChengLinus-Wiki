@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全", "编程工具"]
 >
 > 💡 安全研究的Claude Code技能包
 
-![Claude-BugHunter 仓库卡片](/images/notes/elementalsouls-claude-bughunter/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)

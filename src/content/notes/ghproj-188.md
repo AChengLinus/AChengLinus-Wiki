@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具"]
 >
 > 💡 开源自托管部署平台
 
-![Openship 仓库卡片](/images/notes/oblien-openship/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[oblien/openship](https://github.com/oblien/openship)

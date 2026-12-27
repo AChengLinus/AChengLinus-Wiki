@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "音视频"]
 >
 > 💡 微软TTS框架
 
-![VibeVoice 仓库卡片](/images/notes/microsoft-vibevoice/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[microsoft/VibeVoice](https://github.com/microsoft/VibeVoice)

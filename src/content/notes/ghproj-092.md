@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "网络"]
 >
 > 💡 视觉agent框架
 
-![Vision-Agents 仓库卡片](/images/notes/codebanesr-vision-agents/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[codebanesr/Vision-Agents](https://github.com/codebanesr/Vision-Agents)

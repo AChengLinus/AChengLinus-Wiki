@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全", "系统工具"]
 >
 > 💡 面向可审计 AI 系统的语义图谱基础设施
 
-![semantica 仓库卡片](/images/notes/semantica-agi-semantica/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[semantica-agi/semantica](https://github.com/semantica-agi/semantica)

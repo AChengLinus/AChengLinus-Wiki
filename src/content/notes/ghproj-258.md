@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "系统工具"]
 >
 > 💡 Agent 友好的设计系统
 
-![Astryx 仓库卡片](/images/notes/meta-astryx/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[meta/astryx](https://github.com/meta/astryx)

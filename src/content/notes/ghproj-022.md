@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全", "系统工具"]
 >
 > 💡 AI Agent的工具集
 
-![composio 仓库卡片](/images/notes/composiohq-composio/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[ComposioHQ/composio](https://github.com/ComposioHQ/composio)

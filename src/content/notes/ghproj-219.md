@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "音视频", "数据"]
 >
 > 💡 本地AI语音工作台
 
-![VoiceStudio 仓库卡片](/images/notes/debpalash-voicestudio/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)

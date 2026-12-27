@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "网络"]
 >
 > 💡 DeepSeek 的推理加速框架
 
-![DeepSpec 仓库卡片](/images/notes/deepseek-ai-deepspec/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[deepseek-ai/DeepSpec](https://github.com/deepseek-ai/DeepSpec)

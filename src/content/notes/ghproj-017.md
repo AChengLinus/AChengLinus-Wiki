@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "音视频"]
 >
 > 💡 超过Sora的万象2.1
 
-![wan2.1 仓库卡片](/images/notes/wan-video-wan2.1/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1)

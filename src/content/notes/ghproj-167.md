@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "音视频"]
 >
 > 💡 Agent 视频生产系统
 
-![OpenMontage 仓库卡片](/images/notes/calesthio-openmontage/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[calesthio/OpenMontage](https://github.com/calesthio/OpenMontage)

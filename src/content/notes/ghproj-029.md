@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具", "AI"]
 >
 > 💡 shell 连接中心
 
-![xpipe 仓库卡片](/images/notes/xpipe-io-xpipe/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[xpipe-io/xpipe](https://github.com/xpipe-io/xpipe)

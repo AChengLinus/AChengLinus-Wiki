@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "网络"]
 >
 > 💡 开源的 AI 编程代理
 
-![opencode 仓库卡片](/images/notes/anomalyco-opencode/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[anomalyco/opencode](https://github.com/anomalyco/opencode)

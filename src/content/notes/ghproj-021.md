@@ -11,8 +11,6 @@ tags: ["GitHub周报"]
 >
 > 💡 Manus开源实现
 
-![OpenManus 仓库卡片](/images/notes/mannaandpoem-openmanus/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[mannaandpoem/OpenManus](https://github.com/mannaandpoem/OpenManus)

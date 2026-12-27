@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "系统工具", "设计"]
 >
 > 💡 用 Rust 重写的《我的世界》Java 版
 
-![Horizon 仓库卡片](/images/notes/horizon-rust-horizon/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[horizon-rust/horizon](https://github.com/horizon-rust/horizon)

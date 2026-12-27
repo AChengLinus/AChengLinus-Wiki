@@ -11,8 +11,6 @@ tags: ["GitHub周报", "音视频", "AI", "编程工具"]
 >
 > 💡 腾讯的视频生成模型
 
-![HunyuanVideo 仓库卡片](/images/notes/tencent-hunyuan-hunyuanvideo/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo)

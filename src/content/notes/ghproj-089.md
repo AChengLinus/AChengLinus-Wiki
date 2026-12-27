@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计"]
 >
 > 💡 超轻量的clawdbot
 
-![nanobot 仓库卡片](/images/notes/hkuds-nanobot/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[HKUDS/nanobot](https://github.com/HKUDS/nanobot)

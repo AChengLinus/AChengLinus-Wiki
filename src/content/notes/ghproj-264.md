@@ -11,8 +11,6 @@ tags: ["GitHub周报", "音视频", "AI", "编程工具"]
 >
 > 💡 超高性价比的新视频生成模型
 
-![MAGI-2 Preview 仓库卡片](/images/notes/sandai-org-magi-2-preview/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[SandAI-org/MAGI-2-preview](https://github.com/SandAI-org/MAGI-2-preview)

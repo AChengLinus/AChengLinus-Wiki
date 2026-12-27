@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 深度金融研究智能体
 
-![dexter 仓库卡片](/images/notes/virattt-dexter/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[virattt/dexter](https://github.com/virattt/dexter)

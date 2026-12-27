@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计"]
 >
 > 💡 从零实现各种技术的教程合集
 
-![build-your-own-x 仓库卡片](/images/notes/codecrafters-io-build-your-own-x/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)

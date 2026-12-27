@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具", "AI", "编程工具"]
 >
 > 💡 macOS 系统清理工具
 
-![Mole 仓库卡片](/images/notes/tw93-mole/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[tw93/Mole](https://github.com/tw93/Mole)

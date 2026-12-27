@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "编程工具"]
 >
 > 💡 GPT-Image-2提示词大全
 
-![awesome-gpt-image-2-prompts 仓库卡片](/images/notes/evolinkai-awesome-gpt-image-2-prompts/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[EvoLinkAI/awesome-gpt-image-2-prompts](https://github.com/EvoLinkAI/awesome-gpt-image-2-prompts)

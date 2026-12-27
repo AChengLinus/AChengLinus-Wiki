@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计"]
 >
 > 💡 高性能2D UI 布局库
 
-![clay 仓库卡片](/images/notes/nicbarker-clay/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[nicbarker/clay](https://github.com/nicbarker/clay)

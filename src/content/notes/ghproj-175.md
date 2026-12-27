@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具"]
 >
 > 💡 开发者免费服务清单
 
-![free-for-dev 仓库卡片](/images/notes/ripienaar-free-for-dev/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)

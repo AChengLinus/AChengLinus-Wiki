@@ -11,8 +11,6 @@ tags: ["GitHub周报", "数据", "AI", "系统工具"]
 >
 > 💡 通用数据库管理工具
 
-![DBeaver 仓库卡片](/images/notes/dbeaver-dbeaver/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[dbeaver/dbeaver](https://github.com/dbeaver/dbeaver)

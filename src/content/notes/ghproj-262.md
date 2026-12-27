@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 给编程 Agent 的前端指南
 
-![Modern Web Guidance 仓库卡片](/images/notes/googlechrome-modern-web-guidance-src/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)

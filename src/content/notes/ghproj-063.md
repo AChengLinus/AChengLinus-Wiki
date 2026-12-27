@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计"]
 >
 > 💡 自动化备份工具
 
-![zerobyte 仓库卡片](/images/notes/nicotsx-zerobyte/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[nicotsx/zerobyte](https://github.com/nicotsx/zerobyte)

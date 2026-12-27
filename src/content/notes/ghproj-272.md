@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计"]
 >
 > 💡 AI 的生成式 UI框架
 
-![OpenUI 仓库卡片](/images/notes/thesysdev-openui/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[thesysdev/openui](https://github.com/thesysdev/openui)

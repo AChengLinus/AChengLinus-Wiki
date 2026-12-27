@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具"]
 >
 > 💡 终端文本编辑器
 
-![fresh 仓库卡片](/images/notes/sinelaw-fresh/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[sinelaw/fresh](https://github.com/sinelaw/fresh)

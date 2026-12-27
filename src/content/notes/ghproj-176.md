@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 基于 Claude Code 的 AI 求职工作流
 
-![ai-job-search 仓库卡片](/images/notes/madslorentzen-ai-job-search/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search)

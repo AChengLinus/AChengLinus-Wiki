@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "机器人", "设计"]
 >
 > 💡 CAD 的 Agent Skills 技能库
 
-![text-to-cad 仓库卡片](/images/notes/earthtojake-text-to-cad/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)

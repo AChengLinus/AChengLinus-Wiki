@@ -11,8 +11,6 @@ tags: ["GitHub周报", "音视频", "编程工具", "网络"]
 >
 > 💡 命令行的视频下载器
 
-![yt-dlp 仓库卡片](/images/notes/yt-dlp-yt-dlp/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)

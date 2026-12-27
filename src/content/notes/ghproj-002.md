@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 deepseek的多模态模型
 
-![Janus-Pro 仓库卡片](/images/notes/deepseek-ai-janus/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[deepseek-ai/Janus](https://github.com/deepseek-ai/Janus)

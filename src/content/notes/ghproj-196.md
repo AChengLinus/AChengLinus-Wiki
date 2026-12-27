@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "音视频"]
 >
 > 💡 MiniMax 开源的全模态音视频生成模型
 
-![MiniMax-H3 仓库卡片](/images/notes/minimax-ai-minimax-h3/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[MiniMax-AI/MiniMax-H3](https://github.com/MiniMax-AI/MiniMax-H3)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计"]
 >
 > 💡 视觉AI工具
 
-![OmniParser 仓库卡片](/images/notes/microsoft-omniparser/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[microsoft/OmniParser](https://github.com/microsoft/OmniParser)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具", "设计"]
 >
 > 💡 现代化 Linux 发行版
 
-![omarchy 仓库卡片](/images/notes/basecamp-omarchy/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[basecamp/omarchy](https://github.com/basecamp/omarchy)

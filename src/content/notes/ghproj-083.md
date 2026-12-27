@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "编程工具"]
 >
 > 💡 无代码galgame引擎
 
-![VoidNovelEngine 仓库卡片](/images/notes/voidmatrixheathcliff-voidnovelengine/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[VoidmatrixHeathcliff/VoidNovelEngine](https://github.com/VoidmatrixHeathcliff/VoidNovelEngine)

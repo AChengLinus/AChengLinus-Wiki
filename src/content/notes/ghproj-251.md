@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
 >
 > 💡 网站 SEO 的skill
 
-![Claude SEO 仓库卡片](/images/notes/agricidaniel-claude-seo/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据"]
 >
 > 💡 AI的个性化动态记忆
 
-![Cognee 仓库卡片](/images/notes/topoteretes-cognee/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[topoteretes/cognee](https://github.com/topoteretes/cognee)

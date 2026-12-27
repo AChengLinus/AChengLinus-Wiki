@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 面向结构化决策的开源模型
 
-![Laya 仓库卡片](/images/notes/nandhakishorm-laya/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)

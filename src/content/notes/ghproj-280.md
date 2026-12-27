@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 让 AI 用代码做动画的 Skill
 
-![Cinetic 仓库卡片](/images/notes/leonxlnx-cinetic/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)

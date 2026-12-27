@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计"]
 >
 > 💡 精美源码图片生成工具
 
-![carbon 仓库卡片](/images/notes/carbon-app-carbon/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[carbon-app/carbon](https://github.com/carbon-app/carbon)

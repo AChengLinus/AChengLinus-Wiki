@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计", "编程工具", "AI"]
 >
 > 💡 DESIGN.md 设计系统资源合集
 
-![awesome-design-md 仓库卡片](/images/notes/voltagent-awesome-design-md/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)

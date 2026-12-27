@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计"]
 >
 > 💡 AI姿势参考图库
 
-![AI Pose Gallery 中文版 仓库卡片](/images/notes/anhao-ai-pose-gallery-zh/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)

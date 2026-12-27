@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "音视频"]
 >
 > 💡 本地 Agent 剪视频的技能
 
-![ffmpeg-skill 仓库卡片](/images/notes/kajisho5-ffmpeg-skill/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)

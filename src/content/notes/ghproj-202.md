@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 给 AI Agent 使用的出版级图表设计 Skill
 
-![diagram-design 仓库卡片](/images/notes/cathrynlavery-diagram-design/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)

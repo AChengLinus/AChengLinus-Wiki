@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据"]
 >
 > 💡 AI数据分析库
 
-![pandas-ai 仓库卡片](/images/notes/sinaptik-ai-pandas-ai/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[sinaptik-ai/pandas-ai](https://github.com/sinaptik-ai/pandas-ai)

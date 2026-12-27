@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 手机端智能助理
 
-![Open-AutoGLM 仓库卡片](/images/notes/zai-org-open-autoglm/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[zai-org/Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM)

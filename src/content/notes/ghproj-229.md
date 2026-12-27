@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具"]
 >
 > 💡 AI Agent 的长期记忆系统
 
-![Hindsight 仓库卡片](/images/notes/vectorize-io-hindsight/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)

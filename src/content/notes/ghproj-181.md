@@ -11,8 +11,6 @@ tags: ["GitHub周报", "音视频", "AI"]
 >
 > 💡 长音频多说话人转写与分离模型
 
-![MOSS-Transcribe-Diarize 仓库卡片](/images/notes/openmoss-moss-transcribe-diarize/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[OpenMOSS/MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize)

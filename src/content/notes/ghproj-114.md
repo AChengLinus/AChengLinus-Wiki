@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "安全"]
 >
 > 💡 Claude Code配置优化插件
 
-![Everything Claude Code 仓库卡片](/images/notes/affaan-m-everything-claude-code/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code)

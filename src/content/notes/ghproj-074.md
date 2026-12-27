@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "系统工具"]
 >
 > 💡 AI操作电脑
 
-![TARS 仓库卡片](/images/notes/bytedance-ui-tars-desktop/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)

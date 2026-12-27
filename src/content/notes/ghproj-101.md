@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 qwen最新模型
 
-![Qwen3.5 仓库卡片](/images/notes/qwenlm-qwen3.8/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[QwenLM/Qwen3.8](https://github.com/QwenLM/Qwen3.8)

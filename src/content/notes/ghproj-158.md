@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具"]
 >
 > 💡 自托管AI工作空间
 
-![Odysseus 仓库卡片](/images/notes/pewdiepie-archdaemon-odysseus/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[pewdiepie-archdaemon/odysseus](https://github.com/pewdiepie-archdaemon/odysseus)

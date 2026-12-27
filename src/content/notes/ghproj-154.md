@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "网络"]
 >
 > 💡 AI 上下文压缩神器
 
-![Headroom 仓库卡片](/images/notes/chopratejas-headroom/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[chopratejas/headroom](https://github.com/chopratejas/headroom)

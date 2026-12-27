@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全", "设计"]
 >
 > 💡 多 Agent 协作的红队安全评估框架
 
-![Decepticon 仓库卡片](/images/notes/bittersecurity-decepticon/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)

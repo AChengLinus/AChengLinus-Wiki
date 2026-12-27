@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具", "编程工具"]
 >
 > 💡 开源版Grok Bot
 
-![OpenMausBot 仓库卡片](/images/notes/milind-soni-openmausbot/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)

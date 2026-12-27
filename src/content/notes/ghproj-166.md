@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具", "设计"]
 >
 > 💡 开源客服平台
 
-![Chatwoot 仓库卡片](/images/notes/chatwoot-chatwoot/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)

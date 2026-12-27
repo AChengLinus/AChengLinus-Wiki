@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 让 AI 少写代码的 Skill
 
-![Ponytail 仓库卡片](/images/notes/dietrichgebert-ponytail/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)

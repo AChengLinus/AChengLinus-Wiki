@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 管理 AI Agent 团队的开源工作台
 
-![Paperclip 仓库卡片](/images/notes/paperclipai-paperclip/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[paperclipai/paperclip](https://github.com/paperclipai/paperclip)

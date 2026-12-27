@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 TypeScript 顶流的 Claude Code 技能包
 
-![Skills 仓库卡片](/images/notes/mattpocock-skills/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[mattpocock/skills](https://github.com/mattpocock/skills)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "效率工具", "系统工具"]
 >
 > 💡 开源团队工作台与团队级记忆系统
 
-![macro 仓库卡片](/images/notes/macro-inc-macro/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[macro-inc/macro](https://github.com/macro-inc/macro)

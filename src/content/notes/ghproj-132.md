@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具", "游戏3D", "编程工具"]
 >
 > 💡 Shopify 创始人做的本地搜索引擎
 
-![QMD 仓库卡片](/images/notes/tobi-qmd/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[tobi/qmd](https://github.com/tobi/qmd)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 Google 开源的 Agent 工作负载编排器
 
-![AX 仓库卡片](/images/notes/google-ax/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[google/ax](https://github.com/google/ax)

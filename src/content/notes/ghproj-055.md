@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "系统工具"]
 >
 > 💡 AI画架构图
 
-![next-ai-draw-io 仓库卡片](/images/notes/dayuanjiang-next-ai-draw-io/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)

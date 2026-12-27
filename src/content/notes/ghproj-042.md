@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "AI"]
 >
 > 💡 3D 建模模型
 
-![SAM 3D 仓库卡片](/images/notes/facebookresearch-sam-3d-objects/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects)

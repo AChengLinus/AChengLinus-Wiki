@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具", "AI", "数据"]
 >
 > 💡 可以离线使用的 AI 会议笔记
 
-![Anarlog 仓库卡片](/images/notes/fastrepl-anarlog/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[fastrepl/anarlog](https://github.com/fastrepl/anarlog)

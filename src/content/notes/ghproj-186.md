@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 Kimi 最新旗舰模型
 
-![Kimi k3 仓库卡片](/images/notes/moonshotai-kimi-code/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code)

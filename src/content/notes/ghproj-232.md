@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具"]
 >
 > 💡 开源版 WorkBuddy
 
-![Octop 仓库卡片](/images/notes/tencentcloud-octop/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[TencentCloud/Octop](https://github.com/TencentCloud/Octop)

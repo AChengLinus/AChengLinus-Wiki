@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 大模型自动解禁工具
 
-![Heretic 仓库卡片](/images/notes/p-e-w-heretic/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[p-e-w/heretic](https://github.com/p-e-w/heretic)

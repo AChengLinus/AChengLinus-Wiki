@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "AI", "系统工具"]
 >
 > 💡 GO语言的游戏引擎
 
-![kaiju 仓库卡片](/images/notes/kaijuengine-kaiju/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[KaijuEngine/kaiju](https://github.com/KaijuEngine/kaiju)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 组织多个 Agent 的工具
 
-![OpenRig 仓库卡片](/images/notes/mvschwarz-openrig/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[mvschwarz/openrig](https://github.com/mvschwarz/openrig)

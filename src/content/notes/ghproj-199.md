@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI", "安全"]
 >
 > 💡 面向逆向和安全研究的 Skill 路由包
 
-![reverse-skill 仓库卡片](/images/notes/zhaoxuya520-reverse-skill/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)

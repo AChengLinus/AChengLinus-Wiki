@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "系统工具"]
 >
 > 💡 jellyfin桌面端
 
-![jellyfin-desktop 仓库卡片](/images/notes/jellyfin-jellyfin-desktop/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[jellyfin/jellyfin-desktop](https://github.com/jellyfin/jellyfin-desktop)

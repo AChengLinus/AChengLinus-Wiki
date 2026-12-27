@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI", "网络"]
 >
 > 💡 把任何软件变成AI可用的CLI
 
-![CLI-Anything 仓库卡片](/images/notes/hkuds-cli-anything/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)

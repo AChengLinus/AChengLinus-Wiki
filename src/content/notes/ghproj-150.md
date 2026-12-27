@@ -11,8 +11,6 @@ tags: ["GitHub周报", "网络", "编程工具", "AI"]
 >
 > 💡 隐身Chromium
 
-![CloakBrowser 仓库卡片](/images/notes/cloakhq-cloakbrowser/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)

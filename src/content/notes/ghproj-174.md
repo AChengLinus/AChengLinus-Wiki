@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 AI 时代的价值投资研究框架
 
-![AI Berkshire 仓库卡片](/images/notes/xbtlin-ai-berkshire/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具", "设计"]
 >
 > 💡 linux桌面环境
 
-![cosmic 仓库卡片](/images/notes/pop-os-cosmic-epoch/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[pop-os/cosmic-epoch](https://github.com/pop-os/cosmic-epoch)

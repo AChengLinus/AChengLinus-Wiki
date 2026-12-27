@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计", "AI"]
 >
 > 💡 最新AI绘图模型
 
-![Flux2 仓库卡片](/images/notes/black-forest-labs-flux2/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[black-forest-labs/flux2](https://github.com/black-forest-labs/flux2)

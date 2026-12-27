@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具", "效率工具"]
 >
 > 💡 本地优先的 AI 会议助手
 
-![Meetily 仓库卡片](/images/notes/zackriya-solutions-meetily/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)

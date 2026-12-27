@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具", "编程工具", "设计"]
 >
 > 💡 人类首次登月的原始源代码
 
-![Apollo-11 仓库卡片](/images/notes/chrislgarry-apollo-11/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11)

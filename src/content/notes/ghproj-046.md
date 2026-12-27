@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具", "设计"]
 >
 > 💡 airpods扩展工具
 
-![Librepods 仓库卡片](/images/notes/librepods-org-librepods/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[librepods-org/librepods](https://github.com/librepods-org/librepods)

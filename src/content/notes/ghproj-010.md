@@ -11,8 +11,6 @@ tags: ["GitHub周报", "设计", "编程工具", "游戏3D"]
 >
 > 💡 开源图标库
 
-![lucide 仓库卡片](/images/notes/lucide-icons-lucide/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[lucide-icons/lucide](https://github.com/lucide-icons/lucide)

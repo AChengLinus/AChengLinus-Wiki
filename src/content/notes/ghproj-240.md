@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 艺术家的AI IDE
 
-![ArtCraft 仓库卡片](/images/notes/storytold-artcraft/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[storytold/artcraft](https://github.com/storytold/artcraft)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全", "数据"]
 >
 > 💡 AI安全工具
 
-![promptfoo 仓库卡片](/images/notes/promptfoo-promptfoo/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)

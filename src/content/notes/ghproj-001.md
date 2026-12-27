@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 端到端的基础模型平台
 
-![oumi 仓库卡片](/images/notes/oumi-ai-oumi/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[oumi-ai/oumi](https://github.com/oumi-ai/oumi)

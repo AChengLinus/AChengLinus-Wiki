@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "音视频"]
 >
 > 💡 大模型微调工具
 
-![unsloth 仓库卡片](/images/notes/unslothai-unsloth/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[unslothai/unsloth](https://github.com/unslothai/unsloth)

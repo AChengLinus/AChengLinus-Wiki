@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 全球公开 IPTV 频道集合
 
-![iptv-org/iptv 仓库卡片](/images/notes/iptv-org-iptv/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[iptv-org/iptv](https://github.com/iptv-org/iptv)

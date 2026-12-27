@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 开源 Agentic Coding
 
-![DeepCode 仓库卡片](/images/notes/hkuds-deepcode/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[HKUDS/DeepCode](https://github.com/HKUDS/DeepCode)

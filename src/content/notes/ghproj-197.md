@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具"]
 >
 > 💡 Firecrawl 开源的快速 PDF 分类与抽取工具
 
-![pdf-inspector 仓库卡片](/images/notes/firecrawl-pdf-inspector/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector)

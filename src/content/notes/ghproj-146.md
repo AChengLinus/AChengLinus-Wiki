@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 新手 vibe coding 入门课
 
-![easy-vibe 仓库卡片](/images/notes/datawhalechina-easy-vibe/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe)

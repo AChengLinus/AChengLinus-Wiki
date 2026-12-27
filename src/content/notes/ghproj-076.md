@@ -11,8 +11,6 @@ tags: ["GitHub周报", "网络"]
 >
 > 💡 icloud下载工具
 
-![icloud_photos_downloader 仓库卡片](/images/notes/icloud-photos-downloader-icloud_photos_downloader/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[icloud-photos-downloader/icloud_photos_downloader](https://github.com/icloud-photos-downloader/icloud_photos_downloader)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "音视频", "编程工具"]
 >
 > 💡 React 生成视频
 
-![remotion 仓库卡片](/images/notes/remotion-dev-remotion/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[remotion-dev/remotion](https://github.com/remotion-dev/remotion)

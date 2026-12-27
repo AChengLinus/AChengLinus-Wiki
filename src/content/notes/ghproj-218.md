@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 面向科学研究的 Agent Skills 技能库
 
-![scientific-agent-skills 仓库卡片](/images/notes/k-dense-ai-scientific-agent-skills/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)

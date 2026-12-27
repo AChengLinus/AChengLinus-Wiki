@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "效率工具", "系统工具"]
 >
 > 💡 离线生存计算机
 
-![Project N.O.M.A.D. 仓库卡片](/images/notes/crosstalk-solutions-project-nomad/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad)

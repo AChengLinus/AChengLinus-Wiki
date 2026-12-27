@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 无限长度影片生成模型
 
-![SkyReels-V2 仓库卡片](/images/notes/skyworkai-skyreels-v2/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[SkyworkAI/SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2)

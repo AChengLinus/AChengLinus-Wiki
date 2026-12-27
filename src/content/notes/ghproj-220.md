@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
 >
 > 💡 让 AI 编程助手输出更直接
 
-![i-have-adhd 仓库卡片](/images/notes/ayghri-i-have-adhd/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)

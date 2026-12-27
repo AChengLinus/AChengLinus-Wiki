@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据", "游戏3D"]
 >
 > 💡 浏览器里的 3D 建筑编辑器
 
-![Pascal Editor 仓库卡片](/images/notes/pascalorg-editor/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[pascalorg/editor](https://github.com/pascalorg/editor)

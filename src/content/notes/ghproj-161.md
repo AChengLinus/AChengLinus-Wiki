@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
 >
 > 💡 AI Agent 持久化规划工具
 
-![Planning-with-Files 仓库卡片](/images/notes/othmanadi-planning-with-files/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "数据", "编程工具"]
 >
 > 💡 开源BI工具
 
-![metabase 仓库卡片](/images/notes/metabase-metabase/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[metabase/metabase](https://github.com/metabase/metabase)

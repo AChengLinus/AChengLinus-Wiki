@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "音视频"]
 >
 > 💡 开源多模态模型
 
-![Step-Video-T2V 仓库卡片](/images/notes/stepfun-ai-step-video-t2v/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[stepfun-ai/Step-Video-T2V](https://github.com/stepfun-ai/Step-Video-T2V)

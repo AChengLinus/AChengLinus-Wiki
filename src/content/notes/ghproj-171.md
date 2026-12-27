@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "音视频"]
 >
 > 💡 开源剪辑工具
 
-![OpenCut 仓库卡片](/images/notes/opencut-app-opencut/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)

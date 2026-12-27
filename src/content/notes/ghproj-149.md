@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "游戏3D"]
 >
 > 💡 给编程Agent装上知识引擎
 
-![CodeGraph 仓库卡片](/images/notes/colbymchenry-codegraph/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "网络", "编程工具", "系统工具"]
 >
 > 💡 浏览器中运行VSCode
 
-![code-server 仓库卡片](/images/notes/coder-code-server/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[coder/code-server](https://github.com/coder/code-server)

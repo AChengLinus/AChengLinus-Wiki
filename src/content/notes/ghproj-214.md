@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 Apache 的本地优先 AI Agent 工作台
 
-![maka 仓库卡片](/images/notes/apache-maka/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[apache/maka](https://github.com/apache/maka)

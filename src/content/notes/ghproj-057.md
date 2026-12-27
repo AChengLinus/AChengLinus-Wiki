@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具", "AI"]
 >
 > 💡 看板工具
 
-![fizzy 仓库卡片](/images/notes/basecamp-fizzy/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[basecamp/fizzy](https://github.com/basecamp/fizzy)

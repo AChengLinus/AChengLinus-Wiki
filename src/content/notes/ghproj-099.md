@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 Rust 版openclaw替代
 
-![zeroclaw 仓库卡片](/images/notes/zeroclaw-labs-zeroclaw/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)

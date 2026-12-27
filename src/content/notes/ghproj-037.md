@@ -11,8 +11,6 @@ tags: ["GitHub周报"]
 >
 > 💡 模块化智能镜子
 
-![MagicMirror² 仓库卡片](/images/notes/magicmirrororg-magicmirror/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror)

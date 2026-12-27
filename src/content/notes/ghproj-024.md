@@ -11,8 +11,6 @@ tags: ["GitHub周报", "数据", "游戏3D", "系统工具"]
 >
 > 💡 高性能游戏数据库
 
-![SpacetimeDB 仓库卡片](/images/notes/clockworklabs-spacetimedb/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB)

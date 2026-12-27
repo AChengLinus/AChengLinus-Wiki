@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 DeepSeek 实用集成
 
-![awesome-deepseek-integration 仓库卡片](/images/notes/deepseek-ai-awesome-deepseek-integration/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 清华多智能体互动课堂
 
-![OpenMAIC 仓库卡片](/images/notes/thu-maic-openmaic/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)

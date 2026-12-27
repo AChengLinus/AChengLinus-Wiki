@@ -11,8 +11,6 @@ tags: ["GitHub周报", "数据", "系统工具", "AI"]
 >
 > 💡 支持多种数据库的轻量开源客户端
 
-![DBX 仓库卡片](/images/notes/t8y2-dbx/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[t8y2/dbx](https://github.com/t8y2/dbx)

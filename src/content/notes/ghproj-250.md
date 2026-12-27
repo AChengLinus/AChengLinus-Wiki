@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 让 AI 操作桌面软件的工具
 
-![agent-desktop 仓库卡片](/images/notes/vercel-labs-agent-desktop/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)

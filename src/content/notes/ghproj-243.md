@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "效率工具"]
 >
 > 💡 生成原生PPT的工作流
 
-![PPT Master 仓库卡片](/images/notes/hugohe3-ppt-master/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)

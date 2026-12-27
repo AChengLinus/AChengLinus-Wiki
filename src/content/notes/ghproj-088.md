@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 提取非结构化文本的库
 
-![langextract 仓库卡片](/images/notes/google-langextract/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[google/langextract](https://github.com/google/langextract)

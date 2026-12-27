@@ -11,8 +11,6 @@ tags: ["GitHub周报", "网络", "AI", "编程工具"]
 >
 > 💡 AI控制浏览器
 
-![browser-use 仓库卡片](/images/notes/browser-use-browser-use/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[browser-use/browser-use](https://github.com/browser-use/browser-use)

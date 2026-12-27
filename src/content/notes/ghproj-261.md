@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 大象和金鱼评审插件
 
-![Elephant-Goldfish Model 仓库卡片](/images/notes/google-elephant-goldfish-model/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 生产级工程 Agent 技能包
 
-![agent-skills 仓库卡片](/images/notes/addyosmani-agent-skills/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)

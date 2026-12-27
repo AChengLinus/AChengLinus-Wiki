@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 OpenAI的Agent开发工具
 
-![openai-agents-python 仓库卡片](/images/notes/openai-openai-agents-python/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[openai/openai-agents-python](https://github.com/openai/openai-agents-python)

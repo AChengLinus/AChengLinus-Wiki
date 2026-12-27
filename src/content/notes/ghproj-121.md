@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 Claude Code 从入门视觉化指南
 
-![Claude How To 仓库卡片](/images/notes/luongnv89-claude-howto/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[luongnv89/claude-howto](https://github.com/luongnv89/claude-howto)

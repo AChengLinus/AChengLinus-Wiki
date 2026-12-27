@@ -11,8 +11,6 @@ tags: ["GitHub周报", "安全", "AI", "数据"]
 >
 > 💡 AI 智能渗透测
 
-![Strix 仓库卡片](/images/notes/usestrix-strix/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[usestrix/strix](https://github.com/usestrix/strix)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "编程工具", "设计"]
 >
 > 💡 3D Gaussian Splat 在线编辑器
 
-![SuperSplat 仓库卡片](/images/notes/playcanvas-supersplat/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[playcanvas/supersplat](https://github.com/playcanvas/supersplat)

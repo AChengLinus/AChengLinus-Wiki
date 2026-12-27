@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具"]
 >
 > 💡 键盘、鼠标统计工具
 
-![keyStats 仓库卡片](/images/notes/debugtheworldbot-keystats/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[debugtheworldbot/keyStats](https://github.com/debugtheworldbot/keyStats)

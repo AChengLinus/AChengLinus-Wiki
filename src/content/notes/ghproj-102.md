@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "安全", "系统工具"]
 >
 > 💡 AI 渗透测试系统
 
-![pentagi 仓库卡片](/images/notes/vxcontrol-pentagi/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)

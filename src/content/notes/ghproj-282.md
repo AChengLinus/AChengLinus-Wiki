@@ -11,8 +11,6 @@ tags: ["GitHub周报", "系统工具", "设计"]
 >
 > 💡 现代化的 Windows 任务管理器
 
-![Argus 仓库卡片](/images/notes/ray-lea-argus/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Ray-lea/Argus](https://github.com/Ray-lea/Argus)

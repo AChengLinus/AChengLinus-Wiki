@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 DeepSeek的大规模模型推理框架
 
-![DeepInfer 仓库卡片](/images/notes/deepseek-ai-deepinfer/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)

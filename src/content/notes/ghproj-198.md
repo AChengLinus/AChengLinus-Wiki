@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 低显存运行大模型的推理工具
 
-![AirLLM 仓库卡片](/images/notes/lyogavin-airllm/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[lyogavin/airllm](https://github.com/lyogavin/airllm)

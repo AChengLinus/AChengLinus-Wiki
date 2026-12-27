@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "设计"]
 >
 > 💡 程序员在家做饭方法指南
 
-![HowToCook 仓库卡片](/images/notes/anduin2017-howtocook/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook)

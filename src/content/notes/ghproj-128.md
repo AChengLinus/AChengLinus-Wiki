@@ -11,8 +11,6 @@ tags: ["GitHub周报"]
 >
 > 💡 免费的录屏神器
 
-![OpenScreen 仓库卡片](/images/notes/siddharthvaddem-openscreen/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen)

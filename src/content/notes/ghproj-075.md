@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 开源的深度研究agent
 
-![MiroThinker 仓库卡片](/images/notes/miromindai-mirothinker/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[MiroMindAI/MiroThinker](https://github.com/MiroMindAI/MiroThinker)

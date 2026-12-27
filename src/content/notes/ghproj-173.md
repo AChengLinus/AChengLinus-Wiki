@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "设计", "编程工具"]
 >
 > 💡 给 AI 编程 Agent 用的设计系统记忆格式
 
-![DESIGN.md 仓库卡片](/images/notes/google-labs-code-design.md/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[google-labs-code/design.md](https://github.com/google-labs-code/design.md)

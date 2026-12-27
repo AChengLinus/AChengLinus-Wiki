@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "机器人", "编程工具"]
 >
 > 💡 NVIDIA 物理AI世界模型平台
 
-![cosmos 仓库卡片](/images/notes/nvidia-cosmos/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[NVIDIA/cosmos](https://github.com/NVIDIA/cosmos)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具", "数据"]
 >
 > 💡 消费级显卡运行deepseek
 
-![Strata 仓库卡片](/images/notes/niko1221-strata/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Niko1221/Strata](https://github.com/Niko1221/Strata)

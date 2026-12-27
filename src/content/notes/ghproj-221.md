@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 飞书官方 CLI 与 Agent Skills
 
-![lark-cli 仓库卡片](/images/notes/larksuite-cli/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[larksuite/cli](https://github.com/larksuite/cli)

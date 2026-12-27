@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 并行 AI Agent 工作台
 
-![Orca 仓库卡片](/images/notes/stablyai-orca/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[stablyai/orca](https://github.com/stablyai/orca)

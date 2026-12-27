@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "音视频"]
 >
 > 💡 切片视频的AI 工具
 
-![AutoClip 仓库卡片](/images/notes/zhouxiaoka-autoclip/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)

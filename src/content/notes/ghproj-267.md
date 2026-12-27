@@ -11,8 +11,6 @@ tags: ["GitHub周报", "网络", "设计", "数据"]
 >
 > 💡 多平台资源下载器
 
-![Ghost Downloader 3 仓库卡片](/images/notes/xiaoyouchr-ghost-downloader-3/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)

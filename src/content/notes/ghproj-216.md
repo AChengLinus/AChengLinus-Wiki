@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 生成可信的架构图的 Skill
 
-![archify 仓库卡片](/images/notes/tt-a1i-archify/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[tt-a1i/archify](https://github.com/tt-a1i/archify)

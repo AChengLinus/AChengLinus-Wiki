@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 Prime Intellect 开源的自进化 RLM 编程与研究 Agent
 
-![prime-agent 仓库卡片](/images/notes/primeintellect-ai-prime-agent/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)

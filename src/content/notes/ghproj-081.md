@@ -11,8 +11,6 @@ tags: ["GitHub周报", "编程工具", "AI", "网络"]
 >
 > 💡 浏览器MCP
 
-![chrome-devtools-mcp 仓库卡片](/images/notes/chromedevtools-chrome-devtools-mcp/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)

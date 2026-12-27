@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 被开源的claudecode
 
-![claude code 仓库卡片](/images/notes/anthropics-claude-code/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[anthropics/claude-code](https://github.com/anthropics/claude-code)

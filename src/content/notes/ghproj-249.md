@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 基于 DeepSeek Harness 的超级智能体
 
-![dsh-superagent-prototype 仓库卡片](/images/notes/deepseek-ai-dsh-superagent-prototype/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)

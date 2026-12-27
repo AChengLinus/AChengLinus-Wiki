@@ -11,8 +11,6 @@ tags: ["GitHub周报"]
 >
 > 💡 把 GIMP 改造成 Photoshop 风格的补丁
 
-![PhotoGIMP 仓库卡片](/images/notes/diolinux-photogimp/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Diolinux/PhotoGIMP](https://github.com/Diolinux/PhotoGIMP)

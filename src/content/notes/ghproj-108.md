@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 多智能体框架
 
-![deer-flow 仓库卡片](/images/notes/bytedance-deer-flow/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[bytedance/deer-flow](https://github.com/bytedance/deer-flow)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具"]
 >
 > 💡 AI 开发技能框架
 
-![Superpowers 仓库卡片](/images/notes/obra-superpowers/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[obra/superpowers](https://github.com/obra/superpowers)

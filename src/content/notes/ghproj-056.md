@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 AI编码的指导
 
-![agents.md 仓库卡片](/images/notes/agentsmd-agents.md/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[agentsmd/agents.md](https://github.com/agentsmd/agents.md)

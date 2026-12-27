@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "数据", "安全"]
 >
 > 💡 让 Agent 逆向分析一切软件的工具
 
-![REA 仓库卡片](/images/notes/morluto-rea/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[morluto/rea](https://github.com/morluto/rea)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "数据"]
 >
 > 💡 Claude Code 记忆插件
 
-![claude-mem 仓库卡片](/images/notes/thedotmack-claude-mem/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)

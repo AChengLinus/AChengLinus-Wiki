@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 端侧的超小型工具调用模型
 
-![needle 仓库卡片](/images/notes/cactus-compute-needle/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[cactus-compute/needle](https://github.com/cactus-compute/needle)

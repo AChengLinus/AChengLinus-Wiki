@@ -11,8 +11,6 @@ tags: ["GitHub周报", "游戏3D", "系统工具", "设计"]
 >
 > 💡 将 PS5 游戏移植到电脑工具
 
-![AnyPS5 仓库卡片](/images/notes/boykopovar-anyps5/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)

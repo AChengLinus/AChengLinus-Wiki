@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具", "AI"]
 >
 > 💡 开源电子签
 
-![DocuSeal 仓库卡片](/images/notes/docusealco-docuseal/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[docusealco/docuseal](https://github.com/docusealco/docuseal)

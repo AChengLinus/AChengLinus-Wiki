@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI"]
 >
 > 💡 kimi最新开源模型
 
-![kimi K2.5 仓库卡片](/images/notes/moonshotai-kimi-k2.5/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[MoonshotAI/Kimi-K2.5](https://github.com/MoonshotAI/Kimi-K2.5)

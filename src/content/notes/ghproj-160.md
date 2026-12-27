@@ -11,8 +11,6 @@ tags: ["GitHub周报", "效率工具", "系统工具"]
 >
 > 💡 Markdown 知识库桌面应用
 
-![Tolaria 仓库卡片](/images/notes/refactoringhq-tolaria/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[refactoringhq/tolaria](https://github.com/refactoringhq/tolaria)

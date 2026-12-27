@@ -11,8 +11,6 @@ tags: ["GitHub周报", "机器人", "AI", "编程工具"]
 >
 > 💡 具身智能资料库
 
-![Embodied-AI-Guide 仓库卡片](/images/notes/tianxingchen-embodied-ai-guide/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[TianxingChen/Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide)

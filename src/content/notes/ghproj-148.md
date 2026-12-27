@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "系统工具"]
 >
 > 💡 桌面AI超级助理
 
-![OpenHuman 仓库卡片](/images/notes/tinyhumansai-openhuman/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)

@@ -11,8 +11,6 @@ tags: ["GitHub周报", "AI", "编程工具", "设计"]
 >
 > 💡 反 AI 味设计 Skill
 
-![Hallmark 仓库卡片](/images/notes/nutlope-hallmark/cover.webp)
-
 ## 📦 项目信息
 
 - 🔗 GitHub：[Nutlope/hallmark](https://github.com/Nutlope/hallmark)
